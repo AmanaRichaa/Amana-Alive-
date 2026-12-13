@@ -1,0 +1,63 @@
+@BGM:Stop
+@BGM:004
+@Back:2
+@Img:Character_1:Delete
+@Img:Character_2:Delete
+@Img:Character_3:Delete
+@Name:Delete
+@Event:OnSpImageOnMesage:Talk_stills_000
+ 
+@Event:BlackOut_Wait
+ 
+@Event:BlackIn_Wait
+@Event:OffSpImageOnMesage
+@Img:Character_1:Delete
+@Img:Character_2:Talk_Amana_out_012
+@Img:Character_3:Delete
+@Name:Amana
+Hellooo?<>Hello, Rami-chaaan?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+...Yeah, yeah.<>Sorry, I was in a meeting.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_023
+A meeting?! For your day job?!<>Sorry! I'll call back later!
+@Name:Rami
+Oh, you're fine. We just wrapped up.<>Wasn't anything important anyway.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_018
+What's your day job again, Rami-chan?<>Something like... "Angel's Snaggletooth"?
+@Name:Rami
+"The Angel-Slaying Blade."
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_007
+That's it! The one that sounds like a guild in a game!<>What do you do there?
+@Name:Rami
+What do we do...<>We're kind of a vigilante group.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_001
+Vigilantes...?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+We, uh... help humans who've gotten themselves in trouble. That sort of thing.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_012
+Wow, that's pretty noble of you.<>Does it keep you busy?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Nah, I work a desk job.<>The go-getters are all over the place, though.
+That's how I've got time to help you out like this.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_009
+Ohhh, I see.<>Thanks for always being there.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+Don't mention it.<>Give and take.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_007
+Okay, I'll call you after the stream!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Sure thing.
+@Event:NextScene
+ 

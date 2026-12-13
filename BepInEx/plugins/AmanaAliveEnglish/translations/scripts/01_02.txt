@@ -1,0 +1,53 @@
+@BGM:Stop
+@BGM:004
+@Back:1
+@Img:Character_1:Delete
+@Img:Character_2:Delete
+@Img:Character_3:Delete
+@Name:Delete
+@Event:OnSpImageOnMesage:Talk_stills_000
+ 
+@Event:BlackOut_Wait
+ 
+@Event:BlackIn_Wait
+@Event:OffSpImageOnMesage
+@Img:Character_1:Delete
+@Img:Character_3:Talk_Rami_in_001
+@Img:Character_2:Talk_Amana_out_002
+@Name:Rami
+You know those two streamers you said you look up to?
+@Name:Amana
+Uh-huh!
+@Name:Rami
+Ever thought of doing a channel like theirs?
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_001
+Ah... Their channel's for Mares, for one thing.<>I love it, but it's not quite what I wanna do...
+@Img:Character_2:Talk_Amana_out_004
+What about you, Rami-chan? You run an adult channel.<>Why not aim it at Mares? You'd have way more freedom.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+Can't monetize it.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_001
+...Oh. Right.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Besides, my kink doesn't go over well with Mares.<>They get way more excited when there's a cute guy on screen.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_013
+...It's not like your kink's a huge hit with humans, either...
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+You say something?
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_018
+Didn't say a thiiing.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+...Whatever.<>Just remember you're streaming on my channel too when you get back.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_006
+Okaaay!
+@Event:NextScene
+ 

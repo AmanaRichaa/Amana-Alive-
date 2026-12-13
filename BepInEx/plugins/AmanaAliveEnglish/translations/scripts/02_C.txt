@@ -1,0 +1,117 @@
+@BGM:Stop
+@BGM:004
+@Img:Character_1:Delete
+@Img:Character_2:Talk_Amana_in_011
+@Img:Character_3:Talk_Rami_in_001
+@Name:Amana
+And just like that, I'm back!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+Nice work.<>...I'm so glad nothing went wrong.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_012
+I've never been inside a cannon before!<>Felt like this crazy fast roller coaster I went on once.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+You've sure got guts, putting your body on the line like that.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_002
+Wanna come along sometime, Rami-chan?
+@Name:Rami
+Absolutely not.<>I'll die if I leave this room.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_015
+You really hate going out, huh...
+@Name:Rami
+So, about that place you said you wanted to go next.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_002
+Oh, you looked it up?<>Yeah, another viewer told me about that one!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+Don't even think about it.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_008
+Whyyy?!
+@Name:Rami
+Because.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_006
+But whyyy?!<>Is it some sex club that'll get me banned the second it's on camera?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+...Nothing came up. When I searched.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_007
+Zero results?<>...So it's a real hidden gem?!
+@Name:Rami
+Listen. These days, if a supernatural phenomenon exists,<>there's almost always some public trace of it.
+@Img:Character_2:Talk_Amana_in_005
+You know how it works. Like us Mares, it starts as a fantasy.<>That fantasy becomes a rumor. Only when it spreads does the phenomenon take shape.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_005
+Which means...
+@Name:Rami
+It's a fake. Or something else entirely.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_005
+But they even gave me the exact coordinates...
+@Name:Rami
+This comment, right?<>“88.74.32  COME HERE  PLEASE”
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_004
+That's the one!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+...You read that and actually thought you'd go?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_008
+Huh? Yeah!<>It'd be rude to ignore them.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+...Anyway, those coordinates don't turn up a thing.<>All I can see on satellite is some building I can't identify.
+@Img:Character_2:Talk_Amana_in_005
+Someone's trying to lure you to this mystery location.<>Now, what does that tell us?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_006
+It'd make great content.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+No!<>I'm saying it's too risky!
+@Img:Character_2:Talk_Amana_in_005
+Say you get into trouble there and the stream cuts out<>with no way to tell if you're okay. What happens then?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_007
+Uhhh... People might think I died?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+For us Mares, just having people think that is bad news.
+I know how quick you are on your feet,<>but you need to cut out every risk you can. Got it?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_005
+But...
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+...You don't want to ignore them?
+@Name:Amana
+Right.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+...If you're that set on going, I won't stop you.<>But you're on your own.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_013
+...I'm sorry.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+Why are you apologizing?
+@Name:Amana
+'Cause I know you, Rami-chan. You say that, but you'll still come help me.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_005
+Why, you little...!!
+@Event:OnSpImageOnMesage:Talk_stills_003
+@BGM:Stop
+@SE:Yokokudon
+@Event:Wait_1s
+ 
+@Event:NextScene

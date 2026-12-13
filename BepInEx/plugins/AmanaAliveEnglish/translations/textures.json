@@ -1,0 +1,949 @@
+{
+ "entries": [
+  {
+   "name": "BAN",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/BAN.dds",
+   "sha256": "8b8216543d14783e9f099e5d967ed334a40f8b8b598a40cc90a328959a1146ce",
+   "dds_sha256": "ba3834a3657f87c283b8a177f9f0c933b0d1ee19f2b3a33db06a40543acb4ffb"
+  },
+  {
+   "name": "Comic_chapter1_001",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_001.dds",
+   "sha256": "000b0b30ae5b9f22cd1e443c44b8ba6d921685e12633555573c90dad3037f758",
+   "dds_sha256": "9009f785338913b7a010ce38382822f10b9aab71da312556ec37e88dbc258a92"
+  },
+  {
+   "name": "Comic_chapter1_002",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_002.dds",
+   "sha256": "f0b591761e59f8fff9496a8a7e595291aa0ef403ecde364010bc0a9f57440ccb",
+   "dds_sha256": "a554282688a0c0f421588037c66fd8bb3fd51e007a4261ed89536bb05f1e5b0c"
+  },
+  {
+   "name": "Comic_chapter1_003",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_003.dds",
+   "sha256": "112d6f47c0a499e319ee0d32f45219173c318540b0425cee901b161a98cff082",
+   "dds_sha256": "0f3ef1707ddb5873e41bf946e9ea7d132d0da081f042a28338776390fe73d93c"
+  },
+  {
+   "name": "Comic_chapter1_004",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_004.dds",
+   "sha256": "5d24f2effd8ef2158ff5af139f0dbce1cc67eea8c834fb144b4a22bdc369f25c",
+   "dds_sha256": "4750d5eb95b5f22dc936634fab1c3ab9bcfdeebf42fc7291d5b4c9eb6500a4ab"
+  },
+  {
+   "name": "Comic_chapter1_005",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_005.dds",
+   "sha256": "4f6403374000f9a792cce9f05b22b408207c974f7d4e4e240cf5de4e7b85bf71",
+   "dds_sha256": "7b0031f173e855a0a7163a0e2c85a138b39be9c53f9fb77c4a3fcc40c1338a90"
+  },
+  {
+   "name": "Comic_chapter1_006",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_006.dds",
+   "sha256": "d2b53c7d4c8120d9277ac19b24cdd091421981de2e014efcd28269565d1360ad",
+   "dds_sha256": "1140bf3a1c739f6be9fd7ad03a43f3551891568324bdcb66844e8c9ae4a03175"
+  },
+  {
+   "name": "Comic_chapter1_007",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_007.dds",
+   "sha256": "27c352345028a047625f0b661dc029ae3bd47ffc8233d557e6a02aca52ca2f89",
+   "dds_sha256": "2e4e41284c6ed33ea5b3c4a60ccf6e9255ee837ae7de835370b3abbe461a3074"
+  },
+  {
+   "name": "Comic_chapter1_008",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_008.dds",
+   "sha256": "ad0ec9e0ce578c491ef3d05808f9ca7751c7345cae4aebe69d0806cb9fd345d6",
+   "dds_sha256": "24e5236466edd7a50f97caef2e81f2407415e458edfa378f0f6411567f5624c5"
+  },
+  {
+   "name": "Comic_chapter1_009",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_009.dds",
+   "sha256": "008964611bec21da2f652fc6adb828f5e52af4972c4a6bce8bfbec9da15a1c4f",
+   "dds_sha256": "df06ad69c9fc6484021ffe3f10efbf51d2cbc2a51ba4f0e722f92889a0f946e6"
+  },
+  {
+   "name": "Comic_chapter1_010",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_010.dds",
+   "sha256": "2bfa3dec4ea739195b113519902385c58e5b185aae2fc6a3f97b7f1906abdb7e",
+   "dds_sha256": "f3aa6e49da4d020e8fd1f07b33d0f9fb470c7579a360d86935332cef594cbbdb"
+  },
+  {
+   "name": "Comic_chapter1_011",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_011.dds",
+   "sha256": "52dd7f15aec8eff3c42ebf3d2317d2395dd39bc13974c5f2fce928ac64d3fac4",
+   "dds_sha256": "b521c915c0051b738426b7cbd860d162bffd3454698a8f2c7ace66dcb5d84d12"
+  },
+  {
+   "name": "Comic_chapter1_013",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_013.dds",
+   "sha256": "e0b3de0a31c6ab94773ae51ba595bc11feddb9cbcae235bc3d4c50273ce05f61",
+   "dds_sha256": "17305f60b9a7cb3b71a58ed31b14f9d4fe217055d91cedcccece1cb0f38f3cb1"
+  },
+  {
+   "name": "Comic_chapter1_014",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_014.dds",
+   "sha256": "361e498609657cb8fee8b3e94e6811612f9b45426c3bcfa5cdf5137db7dd19f2",
+   "dds_sha256": "bfd49c89d1d027b738302d48c4dd972ff2bbecc5d2316dbf0be1c903272ef9d4"
+  },
+  {
+   "name": "Comic_chapter1_015",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter1_015.dds",
+   "sha256": "dffdb019c84aa5e360d4d61714d8d7fb823faa6de7617ce3fa9763b040d88e80",
+   "dds_sha256": "bbbbfc8c588e1b719a54211d0fc169d8be716dd79ef8eccb56d1f03f93b671c8"
+  },
+  {
+   "name": "Comic_chapter2_001",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_001.dds",
+   "sha256": "cf7ffb863b4d23aac6a6d5abebadcda6c563b9343e92337180f93d4d9f234a4b",
+   "dds_sha256": "f2f4a798158a76e34c4721147ba01ba7f23834bc8bf75074ee1bbdc0f4db5a9d"
+  },
+  {
+   "name": "Comic_chapter2_002",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_002.dds",
+   "sha256": "5ae3a091cf5ae6187aeda123f7464ebdc9bbe686e24accc7a1cf52e44e419531",
+   "dds_sha256": "378069ae2e8cf6d7cfbeafde55ca2fb49069ad3eaf8ae415299c7808bcd6a645"
+  },
+  {
+   "name": "Comic_chapter2_003",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_003.dds",
+   "sha256": "370ef712e40f2ecafda676bbdf85ad2251da44463b6449c60b69c0fd26b2ac47",
+   "dds_sha256": "351eee681ffc97927ef244e840f9bedbffc7672147f18a76dd1c0b346c715067"
+  },
+  {
+   "name": "Comic_chapter2_004",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_004.dds",
+   "sha256": "91406f0e0e29d67e5c2aefde764edb7dc3704b6ebc428ecc5ee9695b86613ad0",
+   "dds_sha256": "b2c8653d3240bac16a3304b9ac697ee58251155ce315be4bf143caed19a304af"
+  },
+  {
+   "name": "Comic_chapter2_005",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_005.dds",
+   "sha256": "66fc1c77e5e02b0c936708707629e507114a91eab70244deecaa3cee9a2f3015",
+   "dds_sha256": "5fc9d2925e22b45110cfa36bf3e03e1db03901e961b6670e8aecb09c88efa400"
+  },
+  {
+   "name": "Comic_chapter2_006",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_006.dds",
+   "sha256": "fd259e40c4cf67bb674149b25e9b05ea17a37ae6f748245654c9c2d43cde95ad",
+   "dds_sha256": "254a9eb3d2509174705219889a3a20f332411f8efc921878d5efb0cd04ef6acc"
+  },
+  {
+   "name": "Comic_chapter2_007",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_007.dds",
+   "sha256": "f34c6b779245a59da9676a4679dc32bf352cc1dc9bdcbb30e6bb3debfec8d91f",
+   "dds_sha256": "ebe2875a4b72a68b6cbdd273121797a10ba4fac8ebecbe07602268c5a54bd171"
+  },
+  {
+   "name": "Comic_chapter2_008",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_008.dds",
+   "sha256": "4c5c10e16f28976469f85595dd83365a61c151f8d4391f527eab19f23843e60f",
+   "dds_sha256": "ca315166b2966d61aa30b1a40970b52a3007a57ab03261d5c8a633d03c4ee692"
+  },
+  {
+   "name": "Comic_chapter2_009",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_009.dds",
+   "sha256": "dec75010d1b55bbc0791ac30b99f51e73b3a6683e3580b526b28c25f12988307",
+   "dds_sha256": "7533bdd87af7620c35e2d9ce4ed508a2be0dde0af715ec8061f1de6a7fb42dea"
+  },
+  {
+   "name": "Comic_chapter2_010",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_010.dds",
+   "sha256": "4d72cb9a97c8fb809c0fe8eb3d56d88df040e7e70db339a67dd030c60dd75d42",
+   "dds_sha256": "e906fc69d694853af087c7353a63438af075a88bfadf948604a922be093b34bc"
+  },
+  {
+   "name": "Comic_chapter2_011",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_011.dds",
+   "sha256": "b900e5163ab85612b1b36c3b4568a7c6299aabff296361ef566dc04f9fb8603c",
+   "dds_sha256": "2e117ba38791395b9c4358c7aa928e69041a6f210346c7414bc5db4e329c0d88"
+  },
+  {
+   "name": "Comic_chapter2_012",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_012.dds",
+   "sha256": "96f1d69f94926f6e61c2077e84ab3639f04745bbdceb85eb283d3f1561aad26f",
+   "dds_sha256": "d461f0df821b3146ee219081c39c54b86419dfbc1d18829a06ee38b3eaeaeadb"
+  },
+  {
+   "name": "Comic_chapter2_013",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_013.dds",
+   "sha256": "79d65a321f7926e2e93a5743fdbcc2287a87111d140f71291a5fc1a24ffe24bf",
+   "dds_sha256": "9a063ddfcd49ce2d9ff58cd479baa670dacbbe9f9b7065b193c47c678e6f5558"
+  },
+  {
+   "name": "Comic_chapter2_014",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_014.dds",
+   "sha256": "24a02257d7786131d3ad39eb40b32837dca81bcb600061c6e2bce19f4d6b04d7",
+   "dds_sha256": "466989c3b27328cd28251d6b367904b503205eb971ee915c57b709b81d44948f"
+  },
+  {
+   "name": "Comic_chapter2_015",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_015.dds",
+   "sha256": "71d04e084f36adb23b5d886ae97b3d3a777ed1d83e7b89089e287d53a291f9dc",
+   "dds_sha256": "8f26b759ed99ea0c62adbb153fdf22cfe3e71199d0f69caf22d77598b8df7dd0"
+  },
+  {
+   "name": "Comic_chapter2_016",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_016.dds",
+   "sha256": "9b6634ba126d1cad33cfa794a0a56869c232381f8b1d2e8ed637f0f16aa4e787",
+   "dds_sha256": "605b7a6ce435165d36532c9e187d114f8806be492af6ecc24c0cb8f28cfd2f8e"
+  },
+  {
+   "name": "Comic_chapter2_017",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_017.dds",
+   "sha256": "200becbedac865c46066a322ff98d256b396a0a9c23cb985092f945387195d59",
+   "dds_sha256": "81da138a767bbb002ad90085f005a7d9a16844f7af4bf421db08530786483810"
+  },
+  {
+   "name": "Comic_chapter2_018",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter2_018.dds",
+   "sha256": "e7f6732feee2911b36bbed54d0f844b41d99b77286fe7e0de036637eb3463d9a",
+   "dds_sha256": "9acd93dd03b46cdc21098e9d77050c4bd39c6cb8494c7036e65ad8e7f3147f13"
+  },
+  {
+   "name": "Comic_chapter3_1_001",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_1_001.dds",
+   "sha256": "9c29145bff5aeb3754679880b415e9a8be38708145b1380973577720e43bc78b",
+   "dds_sha256": "628cf9e9f7cfd08db6007de18ced6d31a4c9faef2125c83e0828f0cc48599ed6"
+  },
+  {
+   "name": "Comic_chapter3_1_002",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_1_002.dds",
+   "sha256": "327f7f20457d623549a521a432e5b35fa2332896b35447fc4cc7ca6a1cf4b6e7",
+   "dds_sha256": "6ea9928583958a649aade9b4bd388eabd896cc87e856c7a5114fb99b7757b409"
+  },
+  {
+   "name": "Comic_chapter3_1_003",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_1_003.dds",
+   "sha256": "16be83bdc470b1bcff4107b4f7bc5b9d5f62356a737e9977372db6ec8c4f5207",
+   "dds_sha256": "d23010e85ff25c2e6f5d8191a9945097a533520727618953541eb4bf14f17688"
+  },
+  {
+   "name": "Comic_chapter3_1_004",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_1_004.dds",
+   "sha256": "b7b97013b76724258fee0a1fa0167396730689db82add80b2c4589cc16c1b01d",
+   "dds_sha256": "00bbb103405942f9255083b98032f78fca04c99d762ac6faa1c111ee094f136a"
+  },
+  {
+   "name": "Comic_chapter3_1_005",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_1_005.dds",
+   "sha256": "b84a6e5d0a68555f0573f51c5f7d175b1fe400291c54b6c27862756e263b1412",
+   "dds_sha256": "d8dfc3eb67e3fda35414ac9cd91472182976a588a6d17b64a3bea73ab816612d"
+  },
+  {
+   "name": "Comic_chapter3_1_006",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_1_006.dds",
+   "sha256": "dd4319c33d6730ec24e27ef6c63c67fcbb9e2926fdff7bb020001cfda84b4af8",
+   "dds_sha256": "d3c20d79b2c81426d4b01342071b4979583e2aa87cf47499924679afb397dda3"
+  },
+  {
+   "name": "Comic_chapter3_1_007",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_1_007.dds",
+   "sha256": "9a03068d57dd0394285056e426cd79cb53899a17a29e684284d1937466ceec0d",
+   "dds_sha256": "06354acab2515e93792188b8258ac3e92a00c174e8428ecaf474dffaca4cf1b9"
+  },
+  {
+   "name": "Comic_chapter3_1_008",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_1_008.dds",
+   "sha256": "b4acc8fe2df76ee2fd69916c342a02283e0730f54819a4e0c1444a8716782fd7",
+   "dds_sha256": "d284509f98ccd1022a1354b3337302bd736f3fbbeaf242f2b6baa354a3a54a0e"
+  },
+  {
+   "name": "Comic_chapter3_1_009",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_1_009.dds",
+   "sha256": "4c421724b37dce0494da1edfcbb941528e6a302877926ca177615ae3e77a44b3",
+   "dds_sha256": "14be72568f0e89ef943dbb1b9f1e2534a1e3c198d521a32f21b399bceb4ddd43"
+  },
+  {
+   "name": "Comic_chapter3_2_001",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_001.dds",
+   "sha256": "8b712996241b1dc252c166a7911449ed65d6b889a02529192ed70c0a42feecf1",
+   "dds_sha256": "b4c850394618fb1b64eb78399a853f4ed89ff04370bc83849aa64774a4e05605"
+  },
+  {
+   "name": "Comic_chapter3_2_002",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_002.dds",
+   "sha256": "9d43c150d9335add5fd187bc65b615807cc857bfbca50620b62036031e9c67ab",
+   "dds_sha256": "03b7c837f79ad6ea626338c625349dad4f74b8c497f2323c18e477c9445b53f4"
+  },
+  {
+   "name": "Comic_chapter3_2_003",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_003.dds",
+   "sha256": "55d499a7962153ad451f7df3da5fd23c077c8587ecfa950a38f6e6892e0dca52",
+   "dds_sha256": "e18b85f12e4e06446cd10c2f1c2cdae84d2c7cf040d283af908d0af9fe21ab05"
+  },
+  {
+   "name": "Comic_chapter3_2_004",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_004.dds",
+   "sha256": "466275abedf3f78b5c4d9e5b4f201c15159d4114e094eef6f45deb5b7a02b9e1",
+   "dds_sha256": "1183e1424d835d24e267b4c59ecccea3041e054fa1b91cce069a0106b68f3e4a"
+  },
+  {
+   "name": "Comic_chapter3_2_005",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_005.dds",
+   "sha256": "35b15c0fe9f6b06548ba01e5306123fe5579f8a2398ebc052f1fe89879d71fad",
+   "dds_sha256": "4f1098ce26133414d62796daa1d526ec6306cc4aff6225d05c774806028cb217"
+  },
+  {
+   "name": "Comic_chapter3_2_006",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_006.dds",
+   "sha256": "010d9ba141f1ba66561f8ad49cbcd2b83ad3de45b76181a33c0ca2f7e7001f1d",
+   "dds_sha256": "913f5a37ebb36d00f2ae5240ac245bf4af0c4d025f39e7a341c2fd033b1adeca"
+  },
+  {
+   "name": "Comic_chapter3_2_007",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_007.dds",
+   "sha256": "e1e5b5b3dcf75ac318fbc717362eb2df396aef80236ec0450ad5a089431152a9",
+   "dds_sha256": "6ef88aa6332b03da37b13705d67fd486122d4a1c959043b2bbfe8aa763a5d127"
+  },
+  {
+   "name": "Comic_chapter3_2_008",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_008.dds",
+   "sha256": "117bc2a4e3223e53c1b89b356e02115de96878f835dcca447defe81d75d61692",
+   "dds_sha256": "1331a002cee8ffa927288a763b25a6a3c00027c1d781b3be51fabf91859faa78"
+  },
+  {
+   "name": "Comic_chapter3_2_009",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_009.dds",
+   "sha256": "6b6afb43a421e92dd1d81c7f2d654cd06bb073ea8e6b7764dfe7e3c0eeebd0a0",
+   "dds_sha256": "4b15144824244cf78153651267074a30eb69f737ed886a968dbee4f204392452"
+  },
+  {
+   "name": "Comic_chapter3_2_010",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_010.dds",
+   "sha256": "f57de03dcf7543e359d4cde4706e5d179101738af368a1cda6b1d9d17f39fa65",
+   "dds_sha256": "0befc5a070a7b707712d7a7e121b422ecdb4aa2394f4bdd4b0f52e55ce7c9cf6"
+  },
+  {
+   "name": "Comic_chapter3_2_011",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_011.dds",
+   "sha256": "15f44b6056dd10a39da76302ceacf81d0b99c2b7b779d9d495c6d9ad27494a6d",
+   "dds_sha256": "09c7cd3c776788ebdef2f8b16097d65a2eaae49da896b8ba254063b8d29ff269"
+  },
+  {
+   "name": "Comic_chapter3_2_012",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_012.dds",
+   "sha256": "3064c7f2b40355d06eea16870efd3944f77a5d5c43d881cfb125cbfc63d7696c",
+   "dds_sha256": "bd12d1c4c3c1d5c32e35899d6266ab5745448985ec5fa513504c973b52b72042"
+  },
+  {
+   "name": "Comic_chapter3_2_013",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_013.dds",
+   "sha256": "170df84a5eda0024e8df5f123cdb1d0516ef7ab40e9ceaf041fe813b18b6180f",
+   "dds_sha256": "26fa037063de106c2720db7617c487930adf09481572bc49ecd96bbecf339838"
+  },
+  {
+   "name": "Comic_chapter3_2_014",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_014.dds",
+   "sha256": "2cb10162ee5d9a2cf10521797a5e5ab3c781ccf9944c367a1c47eb7ce648632c",
+   "dds_sha256": "0a08e091cdeecc3e5c53ad98b7737cc75b2817cabf01a2893fa4a8151d4726e7"
+  },
+  {
+   "name": "Comic_chapter3_2_015",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_015.dds",
+   "sha256": "4ca953b42422b54cdc0c5a0f276ade75a05eedd0dd31d76f505101269cc5a257",
+   "dds_sha256": "b689d2c24c2753d26e1fa89567041379dbcc27bbaf81f06870b935e9d89f5b71"
+  },
+  {
+   "name": "Comic_chapter3_2_016",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_016.dds",
+   "sha256": "82c4daf31b03d3da249d24550719f3b0c1afc3ac13dab74e9480f1d8a85c2a34",
+   "dds_sha256": "577f71e22c2a0bc06067dead218cc241ced5d6bc63b54ad1a8624f2b7e465968"
+  },
+  {
+   "name": "Comic_chapter3_2_017",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_017.dds",
+   "sha256": "a2494ce84b805cd2eda740f813bc0488893402f0445ae33bd8de2ef2d3e18148",
+   "dds_sha256": "b36c51e4c07e88af137cc05f1e32da67397c1b409ddaea8c386a43e527e7d913"
+  },
+  {
+   "name": "Comic_chapter3_2_018",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_018.dds",
+   "sha256": "cc6b45316a8884d37ee3ab329f716a44a8a4dbd8d052adb452409bc4f4c7b7cb",
+   "dds_sha256": "006bba2c8bb4289145989eb78cf9607a7985e4ed81552c1c6a65e1914460c91e"
+  },
+  {
+   "name": "Comic_chapter3_2_019",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_019.dds",
+   "sha256": "e24e725aa687efe0459cd472e08e04986a08dab0fb2c79f3955ecdccb7bae39a",
+   "dds_sha256": "4201ced0ae5bfb7312675d8dbd600abcb756b6fc4ba079585b2bb6eefe6b59ca"
+  },
+  {
+   "name": "Comic_chapter3_2_020",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_020.dds",
+   "sha256": "77adc2462b023849f8f6da72fd4aacdd5fa1d701b7701b64c6d0f03788626418",
+   "dds_sha256": "636f0450c8ade0caa6a8cef0afb875f88a0e17792df044055a0f8dea81d1c98b"
+  },
+  {
+   "name": "Comic_chapter3_2_021",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_021.dds",
+   "sha256": "dccd544b70ed4ffb68606d9cb04ac6ca5e6d816bcbefd027a451f5ac476a6849",
+   "dds_sha256": "1efad26088f142b2372571cdec161eb15306bf6dbcfbeae1c923d246085489f0"
+  },
+  {
+   "name": "Comic_chapter3_2_022",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_022.dds",
+   "sha256": "b3352e580eac9da727196fd0fef4911e0d79b6edb0fd4b486f694e647acb1438",
+   "dds_sha256": "813cf56e6f6496b52cb47872a0554e2fee46755d49605d5b66403dbe5169c593"
+  },
+  {
+   "name": "Comic_chapter3_2_023",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_023.dds",
+   "sha256": "dc4566c43ee48c8df07d5057f562d9fcf92fbc43378c66c2ddef0b20954539c8",
+   "dds_sha256": "7ed0cc5b1125f1471d179e1f3f858dfc02d2e0ca3f48eff4d1fd91e00eb94260"
+  },
+  {
+   "name": "Comic_chapter3_2_024",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_024.dds",
+   "sha256": "d8271d15aa8f482a2bf5ceaee064d80c7cd2fef72a6b4138d8a2d18970a7222f",
+   "dds_sha256": "b4cd2dcaecaefdfbb141f0be5cf0eadeba6f9c976c14dbaa9d0c89b6ecebfc56"
+  },
+  {
+   "name": "Comic_chapter3_2_025",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_025.dds",
+   "sha256": "1c8ab09491999133648efa31301207efac4366de6d99a7202c65c4875327c967",
+   "dds_sha256": "b24ecad14f33fa2f5cdd2707353377b69b25bc502cf855b866337028553136c5"
+  },
+  {
+   "name": "Comic_chapter3_2_026",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_026.dds",
+   "sha256": "c4b9b81ce82839c9a0aeee67f215a0ea2120caf5a91f805f138789bdcd1194ee",
+   "dds_sha256": "a607f5b612a43e1cdb4683c59f73a522cb929391923e4809420d7c21989d9a95"
+  },
+  {
+   "name": "Comic_chapter3_2_027",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_027.dds",
+   "sha256": "03fc734b323a03fc66248e80a028c233d5eec1c41e0ffe0d1ed2fb48ad627919",
+   "dds_sha256": "92ac45cbcb14b413c4bec92320badf1cbcd915abdf174c7b8ea0f65563d5b4fe"
+  },
+  {
+   "name": "Comic_chapter3_2_028",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_028.dds",
+   "sha256": "764e64b197e2591b42506fd32bb46a520125f701d156790d387edc82b633949b",
+   "dds_sha256": "bc63a160f334d827f917bc000823245d23f65755b6983363770db2889ac16471"
+  },
+  {
+   "name": "Comic_chapter3_2_029",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_029.dds",
+   "sha256": "5802fd4848d7338d01228d9eaf0ba8a9f5d80507eb6ec867a152dae294f19a3f",
+   "dds_sha256": "5164b92b45822207e5d97a2f121b3c6a5e4f66c7b7e931b4c81da2cf31074fa0"
+  },
+  {
+   "name": "Comic_chapter3_2_030",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_030.dds",
+   "sha256": "58886f8a9435a5baa0e764d49f97a646178fb69e617b80c77af83edb422a7bbc",
+   "dds_sha256": "0de37366639d04a6e6c812cf1ab2543330b666005e0fc3b93311fd4e1201ceaa"
+  },
+  {
+   "name": "Comic_chapter3_2_031",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_031.dds",
+   "sha256": "545870c8de9cc5beebd23135cecbeae42bf5754d950774b10f601108731b6faf",
+   "dds_sha256": "0a1859c603bc62bfcc591bd934e1110d0069ef8ddab5f62c4303304f0b959e64"
+  },
+  {
+   "name": "Comic_chapter3_2_032",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_032.dds",
+   "sha256": "1abad4f772a0a0ab850dbc5e73ca27a4b51c1eef66cd718633945561e9177b57",
+   "dds_sha256": "e0044c80be297fe05952ddd8dcf5c7f9454823e7a07ab01d99ef648df713bc72"
+  },
+  {
+   "name": "Comic_chapter3_2_033",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_033.dds",
+   "sha256": "f0df9609401c28583598518f01883e6a4276af71761c1f00de45d2a85e640820",
+   "dds_sha256": "39f184c19d0b663bf04bd04a36733bd06ae86fec224df47e5851bfd02dbd937f"
+  },
+  {
+   "name": "Comic_chapter3_2_034",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_034.dds",
+   "sha256": "a34fe7ffb863ed1bd69b2d31d9e1d6bfce629c0375a0293d1ca65460dc81ad8f",
+   "dds_sha256": "d047ab558b2fad1fb22c39b15b71116733a6dfd2227eb773afd3f49dfa448b30"
+  },
+  {
+   "name": "Comic_chapter3_2_035",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_035.dds",
+   "sha256": "9b7654f439508791bcdf6270cf65ada1248a5d0f50a896a79fb9ea28d4de79fa",
+   "dds_sha256": "a07931a7f1fb7e46ff897b14bb2298e0d0764b7583df4acb7d6a3be71ec3c557"
+  },
+  {
+   "name": "Comic_chapter3_2_036",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_036.dds",
+   "sha256": "5d7c9b879fc416438506422d9b26a95ce127c9fd735cfd6a7b66fed212abf4fe",
+   "dds_sha256": "42946f4856175de700463bdee47537bb5e4a13c31406b041f68d114ed80221aa"
+  },
+  {
+   "name": "Comic_chapter3_2_037",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_037.dds",
+   "sha256": "8e6be939c207e563527663038d7953c72eabd77b42a10cda526769ae6f2203d6",
+   "dds_sha256": "471d10f19a9e7c47184bc39d96140559701e21d772e80b26003cf02b2436b86f"
+  },
+  {
+   "name": "Comic_chapter3_2_038",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_038.dds",
+   "sha256": "5623ab561449269664df52375ceb6cb0046f50b4be9f44cc7ce1c9ec76f5d760",
+   "dds_sha256": "bcc6b923a1afcaf6c363c4584fc65fd889a640b2223c8dea7d1ad7e8dee82af4"
+  },
+  {
+   "name": "Comic_chapter3_2_039",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_039.dds",
+   "sha256": "110970e007ec515a83b1d41c5ef221fcc390fcade62b1772b4febd479a36f197",
+   "dds_sha256": "c5713c1972473270325a508e94dc7bf4d15449f8a1daba3a0b3e27b68fd49efc"
+  },
+  {
+   "name": "Comic_chapter3_2_040",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_040.dds",
+   "sha256": "33c85c8099271d64d61d36606779e5a12d70bdc3df33d7ba58870aa05816a0df",
+   "dds_sha256": "953adbe32c3f0cebd3cf60dca54ec039cef4ff1da92b932978534d68c576c269"
+  },
+  {
+   "name": "Comic_chapter3_2_041",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_2_041.dds",
+   "sha256": "c53009ccc5bc87660e9b771a034457d85ffe309667ad0380c35b61c2aee5a8eb",
+   "dds_sha256": "76084a8a24aadd4f4662a73e15be7c934ccec7413b214b458f60c02867f18e81"
+  },
+  {
+   "name": "Comic_chapter3_3_001",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_001.dds",
+   "sha256": "2270176884fe58872e475eca2daddfbbc32996c75b274977b17d8420cae82260",
+   "dds_sha256": "87268bbaadd218bb571011b5e7f3f237ec6d2b3cf7d3691ce0d66bd09ce7143f"
+  },
+  {
+   "name": "Comic_chapter3_3_002",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_002.dds",
+   "sha256": "61c0e863a9f5351b1cd34a31373aba53473a03acee2a0e0c756aaf3ed3495267",
+   "dds_sha256": "ee89648af411e4928dd0b4395541c100a3aba46888e9741e281ea9ef37c80dcb"
+  },
+  {
+   "name": "Comic_chapter3_3_003",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_003.dds",
+   "sha256": "2af6efcdbe778e1190203bcb8a0283e30333c7d9d0783834a34cb32341f6bcfc",
+   "dds_sha256": "63849413807ae861aeb320779923e00edfa7b35b8b048008e7e78123894c0903"
+  },
+  {
+   "name": "Comic_chapter3_3_004",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_004.dds",
+   "sha256": "0cb59732a333f0c6ed58e7d1702e22e3bcccf9192c442e4bfb9312d21e713be1",
+   "dds_sha256": "0ef1a693dda2a15d6efe006c1a46b8dd1c9fdeb9d2cfda2b770d17b8e7018fb0"
+  },
+  {
+   "name": "Comic_chapter3_3_005",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_005.dds",
+   "sha256": "1302a3ec45dd12cf2f340f5566c70334bbc6dd2ee51b12713abda8fd65ba3d6d",
+   "dds_sha256": "79b4dca96b8497983baf694414391469240471ecd83c5c8a7afc0dfd147c013d"
+  },
+  {
+   "name": "Comic_chapter3_3_006",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_006.dds",
+   "sha256": "da4e75009226406ba579e6f0da87d034c33bfb6395c0d454724259dee031b578",
+   "dds_sha256": "c564c886bd58cf0aa57fd1640952a9d9d43783b550093d48ed557c4e08886d79"
+  },
+  {
+   "name": "Comic_chapter3_3_007",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_007.dds",
+   "sha256": "f23a2acd9dbe74d03c55ac025c68fcd938d3dd24ce9519bcc31359d0c5eb8c3d",
+   "dds_sha256": "f2e35f957fc216bde8777e2e932d0104de0984c8ba0bdbc4912b86e50ab135bb"
+  },
+  {
+   "name": "Comic_chapter3_3_008",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_008.dds",
+   "sha256": "0d74afa08f8c5a1536f0963f86811a11ac34d0050aa01c24c008bc745cc0bdca",
+   "dds_sha256": "e46285329654b18515683ae4b918482c47c27be17df1989602a37a7cf3d9aeef"
+  },
+  {
+   "name": "Comic_chapter3_3_009",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_009.dds",
+   "sha256": "fb0e2ed171a156bdf61ed988c215e4d0080076ee7a016227b5dcd5c929d477eb",
+   "dds_sha256": "c908ecff7cac1a6a619476932a6b29892701b38e53a33d25e0ff3b81a9b9df7d"
+  },
+  {
+   "name": "Comic_chapter3_3_010",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_010.dds",
+   "sha256": "77763e975576e5043d74eee6070ea5e4d08283df313366851d3da2f261233a9f",
+   "dds_sha256": "78b1135b27ba8dfdec7e1aae1fb8c3d94a189d152c654e49a26007c383841ae3"
+  },
+  {
+   "name": "Comic_chapter3_3_011",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_011.dds",
+   "sha256": "a12e41280941d0f145e197a26f9853c931a82d746f08e0427659fb4dbdfa54e5",
+   "dds_sha256": "0949d0bd235a311deee85c7099a4c622eb06c821e415aeac9daed09d280e1445"
+  },
+  {
+   "name": "Comic_chapter3_3_012",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_012.dds",
+   "sha256": "25888584a405cb7f25178ded4f69fa32c815dd83d8bdd6b6ccb41e904bda30ea",
+   "dds_sha256": "5fb01feedd28cb6538b44e2e5d5149a96517f57bedf33e19a3f39157ac56d6a0"
+  },
+  {
+   "name": "Comic_chapter3_3_013",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Comic_chapter3_3_013.dds",
+   "sha256": "12800e9fa93b0b09710518dd1b965a74667d4f0d719114508c0fb62a32271613",
+   "dds_sha256": "a3c49d8333979617ea71d73bfed7835c5b2412a5718a9a8e0e9dfd9f0ab3f72f"
+  },
+  {
+   "name": "Credit",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Credit.dds",
+   "sha256": "3bff5e9d408ac41047662018a11ff0a807104bd03f6a978c4406c643377dcba5",
+   "dds_sha256": "f6555c5911437bb2bb2ff71d9bd20df944e3d28469c8035bf96ecb75fecd85de"
+  },
+  {
+   "name": "Demo_Thanks",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Demo_Thanks.dds",
+   "sha256": "7be3d029eb6a753dc086b01b3a9a793f6964f30f71b99e41d3220ac7c447b432",
+   "dds_sha256": "4ffa81d099e7196ca758069b6c6b4bb8edbabd481d4b07ef1bcb8e522cb9560a"
+  },
+  {
+   "name": "Hit_Danger",
+   "width": 1024,
+   "height": 512,
+   "format": 12,
+   "file": "textures/Hit_Danger.dds",
+   "sha256": "36c4ff4160f17b1b35c1efb00c6c569d596ffcdd92aeb856dcdd83208715f76b",
+   "dds_sha256": "cde0cdd381c40d9697510ca9a62f883c94aead9fb36de566ec8e40d4d84e9e13"
+  },
+  {
+   "name": "Talk_stills_000",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Talk_stills_000.dds",
+   "sha256": "bb2cb2096dbd4b4cbe82843e9ac3d5c7a544a0c87c67dd17429753b7d70734b7",
+   "dds_sha256": "c2712797783e7fa45eea89ccbdb1ffcde5ed88b0b5803fa4042129860f77aa02"
+  },
+  {
+   "name": "Talk_stills_001",
+   "width": 1024,
+   "height": 1024,
+   "format": 12,
+   "file": "textures/Talk_stills_001.dds",
+   "sha256": "54f09b305363b8b4570de3a4ab2972131fa2e8d68a63f81d84aee942530216a2",
+   "dds_sha256": "151609ff7e74c4630a387bc9ac63fd39b1daff3dd8c7412fae18d77a67b42ce8"
+  },
+  {
+   "name": "Talk_stills_002",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Talk_stills_002.dds",
+   "sha256": "4bdfee48d0b6c5c14563eabc6786fdbedb377914c6f513a7bb24de0706788f09",
+   "dds_sha256": "5cd7386cc77d0e53a72ad4dafbf4af02c81fc486e4061be28e67e3d08a41adb6"
+  },
+  {
+   "name": "Talk_stills_003",
+   "width": 1920,
+   "height": 1080,
+   "format": 10,
+   "file": "textures/Talk_stills_003.dds",
+   "sha256": "a819cfe757aefaefc01df835632b856d9f3f90bb399890c7491b83767cd04480",
+   "dds_sha256": "8ca41d5955680d0216c529ee2106de396b0977307d76af1165cc11532089596c"
+  },
+  {
+   "name": "Title_logo_003",
+   "width": 2048,
+   "height": 1024,
+   "format": 12,
+   "file": "textures/Title_logo_003.dds",
+   "sha256": "20194de6107387b15774a35f408b75a2abb8ee7add57b9daca3e5cb28feb400f",
+   "dds_sha256": "8f5f94496787bfc226e638689d86af8d8779c96f4b7b0822e596e98b4f38cce7"
+  },
+  {
+   "name": "title_circlelogo",
+   "width": 2048,
+   "height": 1152,
+   "format": 10,
+   "file": "textures/title_circlelogo.dds",
+   "sha256": "69bca01d020a3ed11d11fffa084f76d7c75071ff8cf9d4ac0229eb96d6466e4b",
+   "dds_sha256": "089e7feae2a075533594699155ee10373f9f35ed467e6c39df5043d04b2c19c9"
+  }
+ ]
+}

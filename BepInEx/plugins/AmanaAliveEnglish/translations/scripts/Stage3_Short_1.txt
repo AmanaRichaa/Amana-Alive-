@@ -1,0 +1,366 @@
+@Event:BlackIn
+@SE:Stop
+@BGM:Stop
+@BGM:01
+@Name:Delete
+@Img:H_scene5_001
+A man and a woman face each other in a dark room.
+The man is naked, his erect penis pointing at the woman.
+Half naked, black wings on her back, the woman rests a hand on his penis.
+She smiles mysteriously. She is a succubus.
+@Name:Amana
+"Um, hi! It's Amana Amanai!<>Today I'm trying something you've been requesting for ages, a belly button job..."
+@Name:Amana
+@Img:H_scene5_002
+"Hey, big guy, that's a pretty big dick...<sprite=1> How many centimeters is that?"
+@Name:Young Man
+"About sixteen, ma'am."
+@Name:Amana
+"Ooh, that's looong...<sprite=1> So, with the help of our well-hung guest,<>we're gonna explore the succubus's lust mark while I give him a belly button job!<sprite=1>"
+@Name:Delete
+Amana nudges the penis in her hand against her navel,<>relishing its length and hardness.
+@Name:Amana
+"Anybody know what a lust mark is? How about you, big guy?"
+@Name:Young Man
+"Uh, like a tattoo, ma'am?"
+@Name:Amana
+"Mm-hmm. Technically tattoos look like lust marks, since we had 'em first,<>but yeah, it's something like that that appears on your body."
+"Let's take a look!<sprite=1>"
+@Name:Delete
+@Event:PinkFade
+@Img:H_scene5_003
+A faint pink design appears on Amana's lower belly, right where his penis touches!
+@Name:Amana
+@Img:H_scene5_004
+"That's a lust mark!<sprite=1> The design depends on personal taste, what group you belong to,<>or, uh... who owns you? Sometimes it's part of a contract."
+@Img:H_scene5_003
+"Mostly we're free to choose. It's a succubus's chance to show off her taste.<>Here's mine."
+@Name:Delete
+A faint light pulses from a distinctive lust mark resembling a livestream window.
+@Name:Amana
+"Humans probably get tattoos like this for fashion,<>but for a succubus a lust mark has a definite purpose. Any guesses?"
+@Name:Delete
+Amana turns to the young man.
+@Name:Young Man
+"Hmm, shows how horny you are! ...Maybe?"
+@Name:Amana
+"Ohhh, I see where you're coming from. Pretty close!<>Let's see a lust mark in action with a little milking demo!<sprite=1>"
+@Name:Delete
+With that, Amana starts rubbing his penis against her belly!
+@SE:Swish_Loop
+Rub, rub...<sprite=1> Rub, rub, rub<sprite=1>
+Each time her silky skin brushes the head and underside, sweet pleasure races from his penis through his body.
+@Name:Young Man
+"Whoa... It sticks to me..."
+@Name:Amana
+"Even our skin's special.<sprite=1> Just rubbing it feels amazing, right?<sprite=1>"
+@Name:Delete
+Even without lube, a succubus's soft skin causes no painful friction.<>Instead it sends shivers of pleasure through every sensitive spot.
+Rub, rub, rub, rub<sprite=1> Rub, rub, rub, rub, rub, rub...<sprite=1>
+Her hand merely supports his penis.<>All the stimulation now comes from her belly.
+Even so, his penis quivers with joy<>and has already begun to pulse in preparation for ejaculation.
+@Name:Young Man
+"Oh... Wow...<>So the lust mark kinda... boosts the pleasure, ma'am?"
+@Name:Amana
+"Huh? Nope!<>This has nothing to do with the mark.<sprite=1>"
+@Name:Young Man
+"For real? B-but I'm already..."
+@Name:Delete
+It takes everything he has to hold back the rising urge to come.
+@Name:Amana
+"No need to hold back!<sprite=1> Actually, I want you to come once.<sprite=1><>Go on, let it out!<sprite=1>"
+@Name:Delete
+Amana moves her supporting hand in short strokes, driving him to the edge!
+@SE:Stop
+@SE:Swish_Loop2
+Rub rub rub rub rub rub rub rub rub rub rub rub<sprite=1>
+@Name:Young Man
+"Oh... I-I'm coming, ma'am... Coming...!"
+@Name:Delete
+@SE:Stop
+@SE:FinishLongOut
+@Event:White_Flash2
+@Img:H_scene5_005
+Glop...<sprite=1> Spuuuuurt<sprite=1> Splurrrrrt<sprite=1>
+A huge volume of semen erupts from his penis!!
+@Name:Amana
+"Oh, wow!<sprite=1> Nice load you've got there!<sprite=1><>Keep it coming!<sprite=1> Go, go!<sprite=1>"
+@Name:Delete
+@SE:Stop
+@SE:FinishLongOut
+@Event:White_Flash2
+Spuuuuuuurt<sprite=1><sprite=1><sprite=1> Sputter<sprite=1> Splurrrt<sprite=1>
+The spray of semen paints Amana's lower belly white!
+@Name:Young Man
+"Ngh... Ghh... So much... coming out..."
+@Name:Delete
+The sheer volume, unthinkable under normal circumstances, scares him a little,<>but the pleasure shaking him easily outweighs his fear.
+@Name:Delete
+@SE:Stop
+@SE:FinishLongOut
+@Event:White_Flash2
+Spuuurt...<sprite=1> Splurrt<sprite=1>
+@Img:H_scene5_006
+By the time he finishes, his penis and Amana's lower belly are such a sticky mess
+that more skin is covered in semen than left bare.
+@Name:Young Man
+"Oh... Hah... Damn, I came a ton..."
+@Name:Amana
+"Okaaay, thanks for the load!<sprite=1> Looking good!<sprite=1>"
+@Name:Delete
+Amana gently squeezes his spent penis to soothe it,<>smiling in satisfaction at the semen on her belly.
+@Name:Amana
+"Now it's time for the lust mark!<sprite=1> Eyes up here, everyone!"
+@Name:Delete
+As before, the mark gradually appears on Amana's lower belly!
+@Name:Amana
+"Watch my belly closely... Here goes!<sprite=1>"
+@Event:PinkFade
+@Name:Delete
+@Img:H_scene5_007
+Amana concentrates. The semen on her belly<>disappears as if soaking into her body!!
+@Name:Amana
+"That's what we call life drain.<sprite=1><>A succubus can freely absorb any life force in contact with her body.<sprite=1>"
+@Img:H_scene5_008
+"Life force is a pretty abstract concept. Besides semen, it can mean energy, levels...<>Some of us can even drain years off you if we feel like it.<sprite=1>"
+@Name:Delete
+As she speaks, every trace of semen from his last orgasm<>vanishes into Amana!
+@Name:Amana
+"Ahhh<sprite=1> Thanks for the meal!<sprite=1>"
+@Img:H_scene5_007
+"Now take a look at the mark! See anything different?"
+@Name:Young Man
+"Uh, um... Oh! The color's deeper!"
+@Name:Amana
+"Correct! That life drain took life force into my body,<>and the mark gives you a visual of that."
+@Name:Delete
+Charged with life force, Amana's lust mark is a deeper color and shines more brightly.
+@Name:Young Man
+"Huh... So it's a battery gauge, ma'am?"
+@Name:Amana
+"...Oh. That's actually pretty close."
+@Img:H_scene5_008
+"Now, what can I do with all that life force I just absorbed...?<sprite=1>"
+@Name:Delete
+@SE:Ririri
+@Event:PinkFlash
+Thump...<sprite=1><>Amana's lust mark sends out a pulse of light!
+@Name:Young Man
+"...Huh? Wh-whoa?"
+@Name:Delete
+@Event:White_Flash1
+Throb, throb, THROB<sprite=1><sprite=1><sprite=1>
+His penis, which by all rights should be spent, springs back to life,
+standing so straight it might pierce Amana's belly!!
+@Name:Young Man
+"Whoa, th-that's incredible!"
+@Name:Amana
+@Img:H_scene5_007
+"Right? See, I can use the life force I've taken in<>to restore my partner's sexual stamina!<sprite=1>"
+@Name:Delete
+Delighted by his astonishing recovery, he nevertheless notices something else isn't quite right.
+@Name:Young Man
+"Uh... Amana-san? Something's kinda wrong with my dick..."
+@Name:Amana
+"Huh? Wrong how?"
+@Name:Young Man
+"How? It, uh, itches, kinda... Like it's too hard...<>Like I can't cool down..."
+@Name:Delete
+Veins standing out, his erection throbs rapidly,<>giving off an eerie aura.
+@Name:Young Man
+"Is this... okay, ma'am?"
+@Name:Amana
+"Nope!<sprite=1>"
+@Name:Young Man
+"It's NOT okay?!"
+@Name:Delete
+He stares at her in horror. Amana, by contrast, gives him a mischievous smile.
+@Name:Amana
+"As you can see, to make life drain more efficient,<>we can dramatically boost male reproductive function!<sprite=1>"
+"You'll shoot a way bigger load next time, or come over and over.<>Think of it as a really strong buff.<sprite=1>"
+@Name:Young Man
+"I-I get that, ma'am... But my heart's going thump, thump,<>and it sounds awful loud..."
+@Name:Amana
+"Exactly! The trade-off is that the buff puts a lot of strain on your heart.<>You're trading your life for sexual stamina!<sprite=1>"
+@Name:Young Man
+"What?! I need that!"
+@Name:Amana
+@Img:H_scene5_008
+"Wasn't it in the disclaimer on the casting call?"
+@Name:Young Man
+"...Yes, ma'am."
+@Name:Amana
+"...Did you actually read it?"
+@Name:Young Man
+"...Ma'am. Wh-what do I do now?"
+@Name:Amana
+@Img:H_scene5_007
+"It's temporary. Once you get all that sexual energy out of your system, you're fine."
+"Sooo let's get you off again!<sprite=1>"
+@Name:Delete
+@SE:FingerCuchuLoop
+Shlick<sprite=1> Shlick shlick shlick shlick<sprite=1>
+Amana starts rubbing his penis against her lower belly again!
+@Name:Young Man
+"Wh-whoa?! Even more than before... Damn..."
+@Name:Delete
+Each brush against her belly sends searing pleasure through the taut head!
+@SE:FingerCuchuLoop_High
+Shlick shlick shlick shlick shlick<sprite=1><sprite=1>
+Amana moves her supporting hand in little strokes, adding a handjob to the mix.
+Precum wells up like spring water, making her belly glisten.
+@Name:Amana
+"See?<sprite=1> Feels way better than last time, right?<sprite=1>"
+@Name:Young Man
+"Insane, ma'am...!"
+@Name:Amana
+"Let's go for that second load!<sprite=1>"
+@Name:Delete
+@SE:Hand
+Shluck shluck shluck shluck shluck shluck shluck shluck<sprite=1><sprite=1>
+Her lower belly licks at the underside as her hand strokes the whole shaft.
+Together, they send his urge to come soaring!
+@Name:Amana
+"Come onnn<sprite=1> Shoot a nice thick load and feel good!<sprite=1>"
+@Name:Young Man
+"Ngh... Amana-san, that's gonna..."
+@Name:Amana
+"Squirt that sperm out of your big, rock-hard cock<>and cover me in stinky cum!<sprite=1>"
+@Name:Young Man
+"Ohhhh, I'm coming, coming!!"
+@Name:Delete
+Amana delivers the finishing blow with one powerful upward stroke!
+@Name:Delete
+@SE:Stop
+@SE:FinishLongOut
+@Event:White_Flash2
+@Img:H_scene5_009
+Spuuuuuuuuurt<sprite=1><sprite=1> Splurrrrrt<sprite=1> Glop<sprite=1>
+Once again, semen gushes across Amana's lower belly!
+@Name:Amana
+"So hot...<sprite=1> Wow... It's just pouring out!<sprite=1>"
+@Name:Delete
+@SE:Stop
+@SE:FinishLongOut
+@Event:White_Flash2
+Spurt<sprite=1> Splurrt<sprite=1> Guuuuuuuush<sprite=1><sprite=1>
+His aroused body experiences a release beyond anything he'd imagined.
+@Name:Young Man
+"Gah...! Feels... way too good!!"
+@Name:Delete
+@SE:Stop
+@SE:FinishLongOut
+@Event:White_Flash2
+Glop<sprite=1> Splurrrt<sprite=1> Spuuuuurt<sprite=1>
+The pleasure is so intense his orgasm seems to last forever.
+@Name:Amana
+"...<sprite=1>"
+@Name:Delete
+Amana watches him intently, grinning.
+@Name:Young Man
+"Oh... I can't stop coming..."
+@Name:Delete
+@SE:Stop
+@SE:FinishLongOut
+@Event:White_Flash2
+Spuuuuurt<sprite=1> Sputter<sprite=1><sprite=1><sprite=1> Splurrrrt<sprite=1>
+@Name:Young Man
+@SE:Stop
+@SE:FinishLongOut
+@Event:White_Flash2
+"...Oh... Hh... Um, Amana-sa... I seriously can't stop..."
+@Name:Amana
+"Uh-huh!<sprite=1>"
+@Name:Young Man
+@SE:Stop
+@SE:FinishLongOut
+@Event:White_Flash2
+"Don't give me that 'uh-huh!<sprite=1>'"
+@Name:Amana
+"Okay, let's go for number three!<sprite=1>"
+@Name:Young Man
+"Wh-what?!"
+@Name:Delete
+@SE:FinishLongOut
+@Event:White_Flash2
+His penis is still ejaculating when Amana starts stroking hard again!
+@SE:Hand_150_Loop
+@SE:FingerCuchuLoop
+@SE:FingerCuchuLoop_High
+Stroke stroke stroke stroke stroke stroke stroke stroke stroke<sprite=1><sprite=1><sprite=1><sprite=1>
+@Name:Young Man
+@Event:White_Flash2
+"Oh?! Gah?! W-wait, I'm seriously gonna come agai..."
+@Name:Amana
+"Go on, come again while you're still coming!<sprite=1>"
+@Name:Young Man
+@Event:White_Flash2
+"Ah, aaah, UAAAAAAAAAAAH!!"
+@Name:Delete
+@SE:Stop
+@SE:FingerCuchuLoop
+@SE:FingerCuchuLoop_High
+@SE:Hand
+@SE:FinishLongOut
+@Event:White_Flash2
+@Img:H_scene5_010
+Glop<sprite=1><sprite=1> Splurrrrrrrrrrrrrrrrt<sprite=1><sprite=1>
+Another tremendous load erupts as if chasing the semen already in flight!
+@Name:Young Man
+@Event:White_Flash2
+"Gah, aaaah, no... I'll... I'll die... AAAAAH!!"
+@Name:Delete
+The young man screams at a pleasure that should be physically impossible!!
+@Name:Amana
+"Ooooh, amazing!<sprite=1> That smell, that volume... Unreal...<sprite=1>"
+@Name:Delete
+@SE:FinishLongOut
+@Event:White_Flash2
+Spuuuuuuuurt<sprite=1><sprite=1><sprite=1> Splurrrrt<sprite=1><sprite=1>
+@Name:Young Man
+@Event:White_Flash2
+"Gh... ah... hah... Still... coming..."
+@Name:Delete
+He grits his teeth, barely keeping himself from collapsing.
+@Name:Amana
+"Almost there!<sprite=1> Let's get it aaall out!<sprite=1>"
+@Name:Delete
+As he continues to come, Amana milks the base of his penis with firm squeezes.
+@SE:Stop
+@SE:FinishShort
+Spurt<sprite=1> ...Glop<sprite=1> Guuush...<sprite=1>
+@Img:H_scene5_011
+By the time the back-to-back ejaculations finally subside, Amana is covered in semen from head to toe.
+@Name:Young Man
+"...Haaah... Haaah..."
+@Name:Delete
+Shoulders heaving, he basks in the afterglow.
+@Name:Amana
+"Okaaay, great work!<sprite=1><>See? Pretty amazing, right?"
+@Name:Young Man
+"Yes, ma'am... I'm done for..."
+@Name:Delete
+Filled with the exhaustion and satisfaction of finishing a long-distance run,<>the young man collapses.
+@Name:Amana
+"Everyone, take another look at the lust mark!<sprite=1><>See how it's shining even brighter now?"
+"That's the power of a succubus. We can absorb more life force, more efficiently!<sprite=1>"
+@Name:Young Man
+"...Uh, Amana-san, a minute?"
+@Name:Amana
+"Whaaat?"
+@Name:Young Man
+"...I'm p-pretty beat... Um, any chance I could get a little life force back...?"
+@Name:Amana
+@Img:H_scene5_012
+"Huh? Nope!<sprite=1> It's mine now!<sprite=1>"
+@Name:Young Man
+"N-no way..."
+@Name:Amana
+@Img:H_scene5_011
+"Be careful when you get close to a succubus, everyone!<sprite=1><>See ya next time!<sprite=1>"
+@Name:Delete
+Amana waves cheerfully at the camera. The utterly exhausted young man manages a feeble wave.<>The picture fades out on this study in contrasts...
+@Event:BlackOut
+ 
+@Event:NextScene
+ 

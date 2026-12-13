@@ -1,0 +1,96 @@
+@BGM:Stop
+@BGM:004
+@Back:3
+@Img:Character_1:Delete
+@Img:Character_2:Delete
+@Img:Character_3:Delete
+@Name:Delete
+@Event:OnSpImageOnMesage:Talk_stills_000
+ 
+@Event:BlackOut_Wait
+ 
+@Event:BlackIn_Wait
+@Event:OffSpImageOnMesage
+@Img:Character_1:Delete
+@Img:Character_2:Talk_Amana_out_017
+@Img:Character_3:Talk_Rami_in_004
+@Name:Rami
+...Look, it's your call, okay?<>Going back to that lab, I mean.
+@Name:Amana
+Yes.
+@Name:Rami
+You know what it's like now,<>so sure, it's less risky than last time.
+@Name:Amana
+Yes.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+What I want to know is why that girl...
+@Name:Marta
+@Event:OnImageOnBack:Talk_stills_004
+Marta!
+@Name:Rami
+@Img:Character_2:Talk_Amana_out_019
+@Img:Character_3:Talk_Rami_in_003
+Hiii, Marta-chan!
+@Event:OffImageOnBack
+@Img:Character_2:Talk_Amana_out_017
+@Img:Character_3:Talk_Rami_in_001
+Why is Marta-chan there with you?
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_018
+Well, um... I couldn't just leave her.<>It sort of happened.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+It just happened, huh?
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_023
+She seemed so lonely...<>Imagine being stuck here all alone forever!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+...About that.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_018
+What is it?
+@Name:Rami
+That comment that brought you here.<>A Mare did send it from here using a spoofed signal, but...
+I ran an analysis. The wavelength didn't match Marta-chan's.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_012
+Huh? So some other Mare called me here?
+@Img:Character_2:Talk_Amana_out_007
+Aww, someone was looking out for you,<>Marta!
+@Name:Marta
+@Event:OnImageOnBack:Talk_stills_005
+?
+@Event:OffImageOnBack
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+...Honestly, you.
+@Img:Character_2:Talk_Amana_out_002
+@Img:Character_3:Talk_Rami_in_001
+My point is, as long as you keep streaming,<>you'll keep getting creepy messages like that.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_004
+Great!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+It's not great!
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_001
+But there must be so many lonely Mares out there just like Marta.
+@Img:Character_2:Talk_Amana_out_002
+However it happens, if I get to meet them<>and introduce them to everyone, what more could I ask for?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+...Let's hope they're all like Marta-chan.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_004
+Don't you worry! Leave it to me!<>Besides, I've got you, Rami-chan!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+...You're on your owwwn.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_007
+Liar!
+@Event:NextScene
+ 

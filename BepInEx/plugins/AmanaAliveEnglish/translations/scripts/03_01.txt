@@ -1,0 +1,23 @@
+@BGM:Stop
+@BGM:004
+@Back:3
+@Img:Character_1:Delete
+@Img:Character_2:Delete
+@Img:Character_3:Delete
+@Name:Delete
+@Event:OnSpImageOnMesage:Talk_stills_000
+ 
+@Event:BlackOut_Wait
+ 
+@Event:BlackIn_Wait
+@Event:OffSpImageOnMesage
+@Img:Character_1:Delete
+@Img:Character_2:Talk_Amana_out_001
+@Img:Character_3:Delete
+@Name:Amana
+...?
+@Img:Character_2:Talk_Amana_out_012
+Huh. She's not picking up.
+Maybe something came up at work.<>Oh well! I'll try again after the stream!
+@Event:NextScene
+ 

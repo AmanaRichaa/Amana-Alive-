@@ -1,0 +1,812 @@
+{
+ "entries": [
+  {
+   "source": "(削除済み)",
+   "translation": "(Deleted)"
+  },
+  {
+   "source": "10000人",
+   "translation": "10000 viewers"
+  },
+  {
+   "source": "2つの機能が解放されました！\n\n<size=45>1つめ：『リスタート機能』</size>\n　　　　→「R」ボタン長押しで素早くステージをリスタート！\n\n<size=45>２つめ：『早送り機能』</size>\n　　　　→「F」ボタンを押している間、世界が3倍速！\n　　　　　ほかの操作は受け付けないので、待機時間の短縮用に！",
+   "translation": "Two new features unlocked!\n\n<size=45>1. Quick Restart</size>\nHold R to restart the stage right away!\n\n<size=45>2. Fast Forward</size>\nHold F to run the game at triple speed!\nOther controls are disabled, so use it to skip the wait."
+  },
+  {
+   "source": "3000人",
+   "translation": "3000 viewers"
+  },
+  {
+   "source": "6000人",
+   "translation": "6000 viewers"
+  },
+  {
+   "source": "<color=#FFA300>飛びます</color>",
+   "translation": "<color=#FFA300>Taking Off!</color>"
+  },
+  {
+   "source": "<color=green>古代樹林</color>",
+   "translation": "<color=green>Ancient Forest</color>"
+  },
+  {
+   "source": "<pend>読み込み中...</pend>",
+   "translation": "<pend>Loading...</pend>"
+  },
+  {
+   "source": "<size=100><color=red>余裕</color></size>\nなんだが…？",
+   "translation": "<size=100><color=red>Easy</color></size>\n...right?"
+  },
+  {
+   "source": "<wave a=0.2 f=0.2 w=0.2>\n操作方法\nTab・Back\n</wave>",
+   "translation": "<wave a=0.2 f=0.2 w=0.2>\nControls\nTab / Back\n</wave>"
+  },
+  {
+   "source": "<wave a=0.5 f=0.5 w=0.5>もう一度挑戦</wave>",
+   "translation": "<wave a=0.5 f=0.5 w=0.5>Retry</wave>"
+  },
+  {
+   "source": "<wave a=0.5 f=0.5 w=0.5>イベントを最初から</wave>",
+   "translation": "<wave a=0.5 f=0.5 w=0.5>Restart Scene</wave>"
+  },
+  {
+   "source": "<wave a=0.5 f=0.5 w=0.5>イベントスキップ</wave>",
+   "translation": "<wave a=0.5 f=0.5 w=0.5>Skip Scene</wave>"
+  },
+  {
+   "source": "<wave a=0.5 f=0.5 w=0.5>タイトルへ</wave>",
+   "translation": "<wave a=0.5 f=0.5 w=0.5>Title Screen</wave>"
+  },
+  {
+   "source": "<wave a=0.5 f=0.5 w=0.5>メニューを閉じる</wave>",
+   "translation": "<wave a=0.5 f=0.5 w=0.5>Close Menu</wave>"
+  },
+  {
+   "source": "BAN確率",
+   "translation": "Ban Risk"
+  },
+  {
+   "source": "CGイベント",
+   "translation": "CG Scenes"
+  },
+  {
+   "source": "CG回想",
+   "translation": "Gallery"
+  },
+  {
+   "source": "※真剣にやった結果です",
+   "translation": "Yes, I really did try."
+  },
+  {
+   "source": "↑の種類は\n全部不使用",
+   "translation": "Disable all\nof this type"
+  },
+  {
+   "source": "「10:00」以内にクリア",
+   "translation": "Finish within 10:00"
+  },
+  {
+   "source": "「3:30」以内にクリア",
+   "translation": "Finish within 3:30"
+  },
+  {
+   "source": "「5:00」以内にクリア",
+   "translation": "Finish within 5:00"
+  },
+  {
+   "source": "「5:30」以内にクリア",
+   "translation": "Finish within 5:30"
+  },
+  {
+   "source": "「CG回想」画面から、確認することができます！",
+   "translation": "Check them out in the Gallery!"
+  },
+  {
+   "source": "「CG解放画面」で未開放のCGはクリックすることで条件を確認できるよ！",
+   "translation": "Click a locked CG in the Gallery to see how to unlock it!"
+  },
+  {
+   "source": "「Liveボタン」をクリックして、探索先を選ぼう！サムネを選ぶと選んだ場所の探索に出かけられるよ！",
+   "translation": "Click Live to pick a destination, then click a thumbnail to head out!"
+  },
+  {
+   "source": "「アンロック画面」ではステージクリア時に獲得できるコインでアンロックができるよ。",
+   "translation": "Spend coins you earn by clearing stages on the Unlock screen."
+  },
+  {
+   "source": "「アンロック画面」でアンロックした画像は「再度クリック」して「使用する状態」に変更しよう！",
+   "translation": "Click an image again after unlocking it to enable it!"
+  },
+  {
+   "source": "「アンロック画面」で使用する設定にした画像はランダムに表示されるよ！",
+   "translation": "The game picks a random image from the ones you've enabled!"
+  },
+  {
+   "source": "「アンロック画面」で特定の画像を使用したくない場合、画面下の「不使用ボタン」をクリックしてね！何も選択されていない場合、一番最初の画像になるよ！",
+   "translation": "Click Disable at the bottom to turn off a set of images. If you haven't picked any, you'll see the first one!"
+  },
+  {
+   "source": "「ステージ1」の「ショート」、視聴者数「3000」以上でクリアするか、累計クリア回数が3回になると解放！",
+   "translation": "Clear Stage 1 Short with 3000+ viewers or clear it 3 times."
+  },
+  {
+   "source": "「ステージ1」の「ショート」クリア後に解放",
+   "translation": "Clear Stage 1 Short."
+  },
+  {
+   "source": "「ステージ1」の「ロング」、視聴者数「6000」以上でクリアするか、累計クリア回数が3回になると解放！",
+   "translation": "Clear Stage 1 Long with 6000+ viewers or clear it 3 times."
+  },
+  {
+   "source": "「ステージ1」の「ロング」クリア後に解放",
+   "translation": "Clear Stage 1 Long."
+  },
+  {
+   "source": "「ステージ2」の「ショート」、視聴者数「3000」以上でクリアするか、累計クリア回数が3回になると解放！",
+   "translation": "Clear Stage 2 Short with 3000+ viewers or clear it 3 times."
+  },
+  {
+   "source": "「ステージ2」の「ショート」クリア後に解放",
+   "translation": "Clear Stage 2 Short."
+  },
+  {
+   "source": "「ステージ2」の「ロング」、視聴者数「6000」以上でクリアするか、累計クリア回数が3回になると解放！",
+   "translation": "Clear Stage 2 Long with 6000+ viewers or clear it 3 times."
+  },
+  {
+   "source": "「ステージ2」の「ロング」クリア後に解放",
+   "translation": "Clear Stage 2 Long."
+  },
+  {
+   "source": "「ステージ3」の「ショート」、視聴者数「3000」以上でクリアするか、累計クリア回数が3回になると解放！",
+   "translation": "Clear Stage 3 Short with 3000+ viewers or clear it 3 times."
+  },
+  {
+   "source": "「ステージ3」の「ショート」クリア後に解放",
+   "translation": "Clear Stage 3 Short."
+  },
+  {
+   "source": "「ステージ3」の「ロング」、視聴者数「6000」以上でクリアするか、累計クリア回数が3回になると解放！",
+   "translation": "Clear Stage 3 Long with 6000+ viewers or clear it 3 times."
+  },
+  {
+   "source": "「ステージ3」の「ロング」クリア後に解放",
+   "translation": "Clear Stage 3 Long."
+  },
+  {
+   "source": "「ステージ１」の「ショート」に挑戦しよう。",
+   "translation": "Try Stage 1 Short."
+  },
+  {
+   "source": "「ステージ１」の「ショート」に挑戦時の会話イベント",
+   "translation": "Stage 1 Short - Intro"
+  },
+  {
+   "source": "「ステージ１」の「ショート」の「クリア時」会話イベント",
+   "translation": "Stage 1 Short - Clear"
+  },
+  {
+   "source": "「ステージ１」の「ショート」の「開始時」会話イベント",
+   "translation": "Stage 1 Short - Intro"
+  },
+  {
+   "source": "「ステージ１」の「ショート」のインターバルで会話をしてみよう。",
+   "translation": "Talk during a break in Stage 1 Short."
+  },
+  {
+   "source": "「ステージ１」の「ショート」の会話",
+   "translation": "Stage 1 Short - Chat"
+  },
+  {
+   "source": "「ステージ１」の「ショート」の会話イベント",
+   "translation": "Stage 1 Short - Chat"
+  },
+  {
+   "source": "「ステージ１」の「ショート」をクリアしよう。",
+   "translation": "Clear Stage 1 Short."
+  },
+  {
+   "source": "「ステージ１」の「ロング」のインターバルで会話をしてみよう。",
+   "translation": "Talk during a break in Stage 1 Long."
+  },
+  {
+   "source": "「ステージ１」の「ロング」の会話",
+   "translation": "Stage 1 Long - Chat"
+  },
+  {
+   "source": "「ステージ１」の「ロング」の会話イベント",
+   "translation": "Stage 1 Long - Chat"
+  },
+  {
+   "source": "「ステージ２」の「ショート」に挑戦しよう。",
+   "translation": "Try Stage 2 Short."
+  },
+  {
+   "source": "「ステージ２」の「ショート」に挑戦時の会話イベント",
+   "translation": "Stage 2 Short - Intro"
+  },
+  {
+   "source": "「ステージ２」の「ショート」の「クリア時」会話イベント",
+   "translation": "Stage 2 Short - Clear"
+  },
+  {
+   "source": "「ステージ２」の「ショート」の「開始時」会話イベント",
+   "translation": "Stage 2 Short - Intro"
+  },
+  {
+   "source": "「ステージ２」の「ショート」のインターバルで会話をしてみよう。",
+   "translation": "Talk during a break in Stage 2 Short."
+  },
+  {
+   "source": "「ステージ２」の「ショート」の会話",
+   "translation": "Stage 2 Short - Chat"
+  },
+  {
+   "source": "「ステージ２」の「ショート」の会話イベント",
+   "translation": "Stage 2 Short - Chat"
+  },
+  {
+   "source": "「ステージ２」の「ショート」をクリアしよう。",
+   "translation": "Clear Stage 2 Short."
+  },
+  {
+   "source": "「ステージ２」の「ロング」のインターバルで会話をしてみよう。",
+   "translation": "Talk during a break in Stage 2 Long."
+  },
+  {
+   "source": "「ステージ２」の「ロング」の会話イベント",
+   "translation": "Stage 2 Long - Chat"
+  },
+  {
+   "source": "「ステージ３」の「ショート」に挑戦しよう。",
+   "translation": "Try Stage 3 Short."
+  },
+  {
+   "source": "「ステージ３」の「ショート」に挑戦時の会話イベント",
+   "translation": "Stage 3 Short - Intro"
+  },
+  {
+   "source": "「ステージ３」の「ショート」の「クリア時」会話イベント",
+   "translation": "Stage 3 Short - Clear"
+  },
+  {
+   "source": "「ステージ３」の「ショート」の「脱出後」会話イベント",
+   "translation": "Stage 3 Short - Escape"
+  },
+  {
+   "source": "「ステージ３」の「ショート」の「開始時」会話イベント",
+   "translation": "Stage 3 Short - Intro"
+  },
+  {
+   "source": "「ステージ３」の「ショート」のインターバルで会話をしてみよう。",
+   "translation": "Talk during a break in Stage 3 Short."
+  },
+  {
+   "source": "「ステージ３」の「ショート」のクリア後、脱出しよう",
+   "translation": "Escape after clearing Stage 3 Short."
+  },
+  {
+   "source": "「ステージ３」の「ショート」の会話イベント",
+   "translation": "Stage 3 Short - Chat"
+  },
+  {
+   "source": "「ステージ３」の「ショート」をクリアしよう",
+   "translation": "Clear Stage 3 Short."
+  },
+  {
+   "source": "「ステージ３」の「ロング」のインターバルで会話をしてみよう。",
+   "translation": "Talk during a break in Stage 3 Long."
+  },
+  {
+   "source": "「ステージ３」の「ロング」の会話イベント",
+   "translation": "Stage 3 Long - Chat"
+  },
+  {
+   "source": "「ステージ４」の「ショート」に挑戦しよう。",
+   "translation": "Try Stage 4 Short."
+  },
+  {
+   "source": "「ステージ４」の「ショート」に挑戦時の会話イベント",
+   "translation": "Stage 4 Short - Intro"
+  },
+  {
+   "source": "「ステージ４」の「ショート」の「クリア時」会話イベント",
+   "translation": "Stage 4 Short - Clear"
+  },
+  {
+   "source": "「ステージ４」の「ショート」の「開始時」会話イベント",
+   "translation": "Stage 4 Short - Intro"
+  },
+  {
+   "source": "「ステージ４」の「ショート」のインターバルで会話をしてみよう。",
+   "translation": "Talk during a break in Stage 4 Short."
+  },
+  {
+   "source": "「ステージ４」の「ショート」の会話",
+   "translation": "Stage 4 Short - Chat"
+  },
+  {
+   "source": "「ステージ４」の「ショート」の会話イベント",
+   "translation": "Stage 4 Short - Chat"
+  },
+  {
+   "source": "「ステージ４」の「ショート」をクリアしよう。",
+   "translation": "Clear Stage 4 Short."
+  },
+  {
+   "source": "「ステージ４」の「ロング」のインターバルで会話をしてみよう。",
+   "translation": "Talk during a break in Stage 4 Long."
+  },
+  {
+   "source": "「ステージ４」の「ロング」の会話",
+   "translation": "Stage 4 Long - Chat"
+  },
+  {
+   "source": "「ステージ４」の「ロング」の会話イベント",
+   "translation": "Stage 4 Long - Chat"
+  },
+  {
+   "source": "「探索先選択画面」では、探索先は「ステージをクリア」することで増えていくよ！",
+   "translation": "Clear stages to unlock new destinations!"
+  },
+  {
+   "source": "「探索先選択画面」では、探索先を「長さ」や「難易度」で検索できるよ！",
+   "translation": "Filter destinations by length or difficulty!"
+  },
+  {
+   "source": "「探索先選択画面」の「無敵モード」では記録は残らないけれど、ステージの練習ができるよ！",
+   "translation": "Try Invincible Mode to practice a stage. Your records won't count."
+  },
+  {
+   "source": "「練習モード」では「BANされない」から、好きなだけ走ることができるよ！でも、記録には残らないから注意してね！",
+   "translation": "Run all you want in Practice Mode! You can't get banned, but your records won't count either."
+  },
+  {
+   "source": "【キーボード使用時】\n・「W、↑入力」で「ジャンプ」する",
+   "translation": "Keyboard\nPress W or Up to jump"
+  },
+  {
+   "source": "【コントローラー使用時】\n・「上入力」で「ジャンプ」する",
+   "translation": "Gamepad\nPress Up to jump"
+  },
+  {
+   "source": "【サーカス】探索してみた【短編】 #1",
+   "translation": "Exploring the Circus [Short] #1"
+  },
+  {
+   "source": "【サーカス】探索してみた【短編】 #3",
+   "translation": "Exploring the Circus [Short] #3"
+  },
+  {
+   "source": "【サーカス】探索してみた【長編】 #2",
+   "translation": "Exploring the Circus [Long] #2"
+  },
+  {
+   "source": "【サーカス】探索してみた【長編】 #4",
+   "translation": "Exploring the Circus [Long] #4"
+  },
+  {
+   "source": "【プール】野外訓練記録【短編】 #1",
+   "translation": "Pool Training [Short] #1"
+  },
+  {
+   "source": "【プール】野外訓練記録【長編】 #2",
+   "translation": "Pool Training [Long] #2"
+  },
+  {
+   "source": "【プール】野外訓練記録【長編】 #4",
+   "translation": "Pool Training [Long] #4"
+  },
+  {
+   "source": "【プール野外訓練記録【短編】 #3",
+   "translation": "Pool Training [Short] #3"
+  },
+  {
+   "source": "【古代樹林】探索してみた【短編】 #1",
+   "translation": "Exploring the Ancient Forest [Short] #1"
+  },
+  {
+   "source": "【古代樹林】探索してみた【短編】 #3",
+   "translation": "Exploring the Ancient Forest [Short] #3"
+  },
+  {
+   "source": "【古代樹林】探索してみた【長編】 #2",
+   "translation": "Exploring the Ancient Forest [Long] #2"
+  },
+  {
+   "source": "【古代樹林】探索してみた【長編】 #4",
+   "translation": "Exploring the Ancient Forest [Long] #4"
+  },
+  {
+   "source": "【謎の研究施設】探索してみた【短編】 #1",
+   "translation": "Exploring the Mystery Lab [Short] #1"
+  },
+  {
+   "source": "【謎の研究施設】探索してみた【短編】 #3",
+   "translation": "Exploring the Mystery Lab [Short] #3"
+  },
+  {
+   "source": "【謎の研究施設】探索してみた【長編】 #2",
+   "translation": "Exploring the Mystery Lab [Long] #2"
+  },
+  {
+   "source": "【謎の研究施設】探索してみた【長編】 #4",
+   "translation": "Exploring the Mystery Lab [Long] #4"
+  },
+  {
+   "source": "いや、効く訳無いって（笑）_むしろサキュバスが魅了掛けちゃう側なんですけどー？_ま、魅せますか…夢魔の実力を__*射精回数0回_*絶頂回数7回",
+   "translation": "No way that works, haha._We're the ones who cast charms, remember?_Well, let me show you what a Mare can do...__*0 ejaculations_*7 orgasms"
+  },
+  {
+   "source": "うあぁあああー\nなんでー！",
+   "translation": "Aaaagh!\nWhyyy?!"
+  },
+  {
+   "source": "この後\nとんでも\nないことに...",
+   "translation": "You won't\nbelieve what\nhappens next..."
+  },
+  {
+   "source": "これはノーミスいった",
+   "translation": "That was a perfect run!"
+  },
+  {
+   "source": "こんな\nはずじゃなかった",
+   "translation": "This wasn't\nthe plan!"
+  },
+  {
+   "source": "すこしムズめで巧みな走りが必要な『巧モード』が解放されました！\n\n※クリアしてもCGは解放されませんので、純粋に走りたい気持ちの時に！",
+   "translation": "Hard Mode unlocked! Fancy some trickier runs?\n\nYou won't unlock CGs in this mode. This one's just for the thrill of the run!"
+  },
+  {
+   "source": "すべてのCGが開放されました！",
+   "translation": "All CGs unlocked!"
+  },
+  {
+   "source": "その他",
+   "translation": "Other"
+  },
+  {
+   "source": "はらぺこサキュバス",
+   "translation": "One Hungry Succubus"
+  },
+  {
+   "source": "まだアンロック\nできないよ！",
+   "translation": "Still\nlocked!"
+  },
+  {
+   "source": "もう一度",
+   "translation": "Again"
+  },
+  {
+   "source": "もはや\n近所の\n<color=#476DE3>コンビニ感覚</color>",
+   "translation": "Just like\na trip to the\n<color=#476DE3>corner store</color>"
+  },
+  {
+   "source": "アマナの休日",
+   "translation": "Amana's Day Off"
+  },
+  {
+   "source": "アンロック",
+   "translation": "Unlock"
+  },
+  {
+   "source": "ウィンドウサイズ",
+   "translation": "Window Size"
+  },
+  {
+   "source": "オナサポ配信",
+   "translation": "Live Jerk-Off Coaching"
+  },
+  {
+   "source": "オニノ　ツイセキカイシ\nタダチニ　ダッシュツ　セヨ\n\nTime　2:00",
+   "translation": "PURSUIT STARTED\nESCAPE NOW\n\nTime  2:00"
+  },
+  {
+   "source": "オプション",
+   "translation": "Options"
+  },
+  {
+   "source": "ガチ検証_「サキュバスに催眠は効くの？」",
+   "translation": "Putting It to the Test_Can You Hypnotize a Succubus?"
+  },
+  {
+   "source": "キーボード　・・・メッセージ送り：Z・Enter、メニュー表示：左右SHIFT、メッセージ非表示：Space、 オート送り：Ctrl（３段階）、高速送り：Altキー\nゲームパッド・・・メッセージ送り：A・B、        メニュー表示：START、     メッセージ非表示：トリガー、オート送り：X（３段階）、　   高速送り：Y",
+   "translation": "Keyboard   Next Z/Enter   Menu Shift   Hide Space   Auto (3 speeds) Ctrl   Fast Alt\nGamepad   Next A/B   Menu START   Hide Trigger   Auto (3 speeds) X   Fast Y"
+  },
+  {
+   "source": "キーボード　・・・メッセージ送り：Z・Enter、メニュー表示：左右SHIFT、メッセージ非表示：Space、 オート送り：Ctrl（３段階）、高速送り：Altキー\nゲームパッド・・・メッセージ送り：A・B、　 　メニュー表示：START、   メッセージ非表示：トリガー、オート送り：X（３段階）、　  高速送り：Y",
+   "translation": "Keyboard   Next Z/Enter   Menu Shift   Hide Space   Auto (3 speeds) Ctrl   Fast Alt\nGamepad   Next A/B   Menu START   Hide Trigger   Auto (3 speeds) X   Fast Y"
+  },
+  {
+   "source": "キーボード　・・・メッセージ送り：Z・Enter、メニュー表示：左右Shift、メッセージ非表示：Space、　 オート送り：Ctrl（３段階）、 高速送り：Altキー\nゲームパッド・・・メッセージ送り：A・B、　　メニュー表示：START、　　メッセージ非表示：トリガー、オート送り：X（３段階）、　  高速送り：Y",
+   "translation": "Keyboard   Next Z/Enter   Menu Shift   Hide Space   Auto (3 speeds) Ctrl   Fast Alt\nGamepad   Next A/B   Menu START   Hide Trigger   Auto (3 speeds) X   Fast Y"
+  },
+  {
+   "source": "ゲームを終了します。\n\nよろしいですか？",
+   "translation": "Quit the game?\n\nAre you sure?"
+  },
+  {
+   "source": "ゲーム開始！",
+   "translation": "Start!"
+  },
+  {
+   "source": "コンボ数",
+   "translation": "Combo"
+  },
+  {
+   "source": "サウンド",
+   "translation": "Sound"
+  },
+  {
+   "source": "サキュバスの多くはとても友好的ですが、_飢餓状態の彼女達には絶対に近付いてはなりません_（※「ぼくのわたしのなぜなにサキュバス」民明書房刊）__*射精回数1回",
+   "translation": "Most succubi are quite friendly,_but never approach one who's starving._(From My First Succubus Q&A, Minmei Press)__*1 ejaculation"
+  },
+  {
+   "source": "サキュバスの淫紋ってなあに？みんなは知ってるかな？_今日は一緒にサキュバスの淫紋を紐解いていく_講習配信！_臍コキをトッピングしていざサキュバス学の世界へ！__*射精回数3回",
+   "translation": "What's a succubus's lust mark? Anyone know?_Today we'll unravel the mystery together_in a live lecture!_Dive into Succubus Studies with a bonus belly button job!__*3 ejaculations"
+  },
+  {
+   "source": "サキュバス学概論_「淫紋の機能と仕組み」 ",
+   "translation": "Succubus Studies 101_How Lust Marks Work"
+  },
+  {
+   "source": "ステージをクリア\r",
+   "translation": "Clear the stage"
+  },
+  {
+   "source": "デバッグモードが開放されました！",
+   "translation": "Debug Mode unlocked!"
+  },
+  {
+   "source": "ハイライト:ドラゴンセックス編",
+   "translation": "Highlights - Dragon Sex"
+  },
+  {
+   "source": "フルスクリーン",
+   "translation": "Fullscreen"
+  },
+  {
+   "source": "プラベ搾精",
+   "translation": "A Private Milking"
+  },
+  {
+   "source": "ポリネシアンセックスやってみた__*射精回数1回",
+   "translation": "We Tried Polynesian Sex__*1 ejaculation"
+  },
+  {
+   "source": "ムズめ",
+   "translation": "Kinda Hard"
+  },
+  {
+   "source": "メイン",
+   "translation": "Main"
+  },
+  {
+   "source": "メニュー",
+   "translation": "Menu"
+  },
+  {
+   "source": "メニューへ",
+   "translation": "Menu"
+  },
+  {
+   "source": "ラミでーす。_丸一日獣姦シリーズ、今回はお馬さん編_*無料会員の方は冒頭のみご覧頂けます__*射精回数0回",
+   "translation": "Rami here!_Today's all-day bestiality special features a horse._*Free members can only watch the opening.__*0 ejaculations"
+  },
+  {
+   "source": "ラミでーす。_獣姦シリーズ、ドラゴン編のハイライト動画だよ。_裏話なんだけど、膣が元のサイズに戻るまで一週間掛かった。__*射精回数1回",
+   "translation": "Rami here!_Here are the highlights from the dragon episode of my bestiality series._Fun fact, it took a week for my vagina to shrink back to normal.__*1 ejaculation"
+  },
+  {
+   "source": "ランダムイベント",
+   "translation": "Random Scene"
+  },
+  {
+   "source": "リスナーの童貞くんのご要望に応える参加型企画再び！_本番含めて何でもあり…って足コキ？_だからセックスでも良いんだってば！！__*射精回数2回",
+   "translation": "Virgin-kun's back to call the shots!_Anything goes, even intercourse... A footjob?_I told you we could have sex!!__*2 ejaculations"
+  },
+  {
+   "source": "リスナーの童貞くんのご要望に応える参加型企画！_NG(ほぼ)無しのバーリトゥードで_童貞くんが願う渾身のリクエストとは…！？__*射精回数2回",
+   "translation": "My viewer Virgin-kun gets to call the shots!_With (almost) nothing off limits,_what's his one big request going to be?!__*2 ejaculations"
+  },
+  {
+   "source": "・ゲームの終了",
+   "translation": "Quit Game"
+  },
+  {
+   "source": "不定形触手生物の貴重な搾精シーン",
+   "translation": "Rare Footage of an Amorphous Tentacle Creature Milking a Man"
+  },
+  {
+   "source": "乳首開発SP  二回目",
+   "translation": "Nipple Training Special 2"
+  },
+  {
+   "source": "乳首開発SP  初回",
+   "translation": "Nipple Training Special 1"
+  },
+  {
+   "source": "乳首開発に興味がある！でもちょっと怖いかも？_そんな貴方にオススメの初心者向け乳首開発！_画面に合わせて乳首を弄ってキミも乳首マゾになろう！__*射精回数1回 ",
+   "translation": "Curious about nipple training but a little scared?_This beginner session is for you!_Follow along and turn yourself into a nipple slut!__*1 ejaculation"
+  },
+  {
+   "source": "今日は配信はおやすみなので_プライベートなえっちを堪能します_ショタにお兄さん、ちんぽ数あれど_たまに食べたくなるなるこんな精液__*射精回数3回",
+   "translation": "No stream today, so I'm enjoying_some sex in private. From little boys to grown men,_there are all kinds of dicks out there._But sometimes I get a craving for this particular cum.__*3 ejaculations"
+  },
+  {
+   "source": "今日は雑談配信しまーす_質問とかあったらどんどんコメントしてね<sprite=4>_セックスはしてません。してないが？__*射精回数2回",
+   "translation": "Just chatting todaaay!_Drop your questions in chat<sprite=4>_I'm not having sex. I'm not, okay?__*2 ejaculations"
+  },
+  {
+   "source": "会話イベント",
+   "translation": "Chats"
+  },
+  {
+   "source": "何か変な人だったけど満足そうなので何よりです__*射精回数2回",
+   "translation": "He was a bit odd, but hey, he seemed happy.__*2 ejaculations"
+  },
+  {
+   "source": "再び",
+   "translation": "Back Again"
+  },
+  {
+   "source": "再挑戦",
+   "translation": "Retry"
+  },
+  {
+   "source": "初回履修済みのマゾくん達に向けたキツめの乳首調教！_ハードな言葉責めで、一緒に気持ちよくなっちゃおう！__*射精回数1回 ",
+   "translation": "Tougher training for you masochists who took the first class!_Let's get off together with some seriously filthy talk!__*1 ejaculation"
+  },
+  {
+   "source": "別に誰かと付き合ってたりはしないんだけど_そう言うプレイが好きならとことんマゾ煽りしてあげる<sprite=0>_みじめにぴゅっぴゅしちゃおうねー<sprite=0>__*射精回数2回",
+   "translation": "I'm not dating anyone, but if that's your thing,_I'll tease you all you want, you little masochist<sprite=0>_Go on, give me a few pathetic little spurts<sprite=0>__*2 ejaculations"
+  },
+  {
+   "source": "参上",
+   "translation": "I'm Here!"
+  },
+  {
+   "source": "嗅ぎオナ配信",
+   "translation": "Sniff & Play Live"
+  },
+  {
+   "source": "夜の学校",
+   "translation": "School at Night"
+  },
+  {
+   "source": "寝取らせ報告風添い寝手コキ",
+   "translation": "Cuckold Confessions and a Bedtime Handjob"
+  },
+  {
+   "source": "巧モード",
+   "translation": "Hard Mode"
+  },
+  {
+   "source": "巧（ハード）モードが開放されました！",
+   "translation": "Hard Mode unlocked!"
+  },
+  {
+   "source": "徹夜作業で疲労困憊、_お腹は空いてるけど冷蔵庫には何も無し。_宅配で良いんじゃない？_最近はアプリから注文も出来ちゃう__*射精回数2回",
+   "translation": "I'm wiped after working all night._Starving, too, but the fridge is empty._Why not get delivery?_You can even order on an app these days.__*2 ejaculations"
+  },
+  {
+   "source": "探索の長さ",
+   "translation": "Length"
+  },
+  {
+   "source": "探索の難易度",
+   "translation": "Difficulty"
+  },
+  {
+   "source": "新たに「6種類のCG」が追加されました！",
+   "translation": "6 new CGs added!"
+  },
+  {
+   "source": "最大コンボ数",
+   "translation": "Best Combo"
+  },
+  {
+   "source": "最短クリア時間",
+   "translation": "Best Time"
+  },
+  {
+   "source": "最高視聴者数",
+   "translation": "Peak Viewers"
+  },
+  {
+   "source": "服を脱ぐ所からお射精後のアフターケアまで_しっかりサポート！_最高の一発をキメる為の、サキュバスによる懇切丁寧な_オナニーサポート配信！__*射精回数1回",
+   "translation": "From taking your clothes off to aftercare once you come,_I've got you covered!_Let a succubus guide you every step of the way_to the best jerk-off session of your life!__*1 ejaculation"
+  },
+  {
+   "source": "淫魔のパイズリ女神の抱擁",
+   "translation": "A Succubus Titjob, a Goddess's Embrace"
+  },
+  {
+   "source": "無敵モード",
+   "translation": "Invincible Mode"
+  },
+  {
+   "source": "無料プラン:_1day馬小屋ガチハメ生交尾 ",
+   "translation": "Free Preview:_A Full Day of Bareback Sex in the Stable"
+  },
+  {
+   "source": "研究所奥地に秘匿されていた正体不明の生物、マルタ。_彼女は一体何なのか？_学会の権威（自称）と一緒に、謎とロマンを紐解こう！__*射精回数　測定不能 ",
+   "translation": "Marta was hidden away deep inside the lab._What exactly is she?_Join a (self-proclaimed) leading scholar to explore this fascinating mystery!__*Ejaculations beyond measure"
+  },
+  {
+   "source": "童貞くんリクエスト！パイズリ編 ",
+   "translation": "Virgin-kun Requests! Titjob Edition"
+  },
+  {
+   "source": "童貞くんリクエスト！足コキ編",
+   "translation": "Virgin-kun Requests! Footjob Edition"
+  },
+  {
+   "source": "絶対に許さない",
+   "translation": "I'll never forgive you"
+  },
+  {
+   "source": "練習モード",
+   "translation": "Practice Mode"
+  },
+  {
+   "source": "脱出後イベントへ\n\n※クリア扱いになります",
+   "translation": "Skip to Escape Scene\n\nCounts as a clear"
+  },
+  {
+   "source": "蒸れたおちんぽ嗅ぎながらオナるのさいっこお～<sprite=0>_思わずサキュバスフェロモンだだ漏れで_ノーハンド射精もキメさせちゃいました<sprite=4>__*射精回数1回",
+   "translation": "Nothing beats getting off to the smell of sweaty cock<sprite=0>_I let so many succubus pheromones slip out_he even came hands-free<sprite=4>__*1 ejaculation"
+  },
+  {
+   "source": "行けそう",
+   "translation": "I got this"
+  },
+  {
+   "source": "視聴者数",
+   "translation": "Viewers"
+  },
+  {
+   "source": "視聴者数が「1500」人以上でクリア",
+   "translation": "Finish with 1500+ viewers"
+  },
+  {
+   "source": "視聴者数が「3000」人以上でクリア",
+   "translation": "Finish with 3000+ viewers"
+  },
+  {
+   "source": "視聴者数が「6000」人以上でクリア",
+   "translation": "Finish with 6000+ viewers"
+  },
+  {
+   "source": "視聴開始",
+   "translation": "Watch"
+  },
+  {
+   "source": "謎の研究施設の\n<color=#F5D100><size=80>秘密</size></color>",
+   "translation": "Mystery Lab\n<color=#F5D100><size=80>Secrets</size></color>"
+  },
+  {
+   "source": "通常モード",
+   "translation": "Normal Mode"
+  },
+  {
+   "source": "雑談配信※",
+   "translation": "Just Chatting*"
+  },
+  {
+   "source": "～ CG回想 ～",
+   "translation": "~ Gallery ~"
+  },
+  {
+   "source": "～ オプション ～",
+   "translation": "~ Options ~"
+  },
+  {
+   "source": "～ 探索先の選択 ～",
+   "translation": "~ Choose a Destination ~"
+  },
+  {
+   "source": "～ 脱衣アンロック ～",
+   "translation": "~ Strip Unlocks ~"
+  }
+ ]
+}

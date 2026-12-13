@@ -1,0 +1,50 @@
+# BEGIN DazedTL portable translation settings
+!/.dazedtl/
+/.dazedtl/*
+!/.dazedtl/glossary.txt
+!/.dazedtl/settings.json
+!/.dazedtl/skills/
+/.dazedtl/skills/*
+!/.dazedtl/skills/*.md
+# END DazedTL portable translation settings
+
+# BEGIN DazedTL Len project work
+# Len work, guidance, translation stores and QA artifacts stay local.
+/.dazedtl/**
+.env
+.env.*
+.api_key
+api_keys.json
+*_key.txt
+*_keys.txt
+.venv/
+venv/
+__pycache__/
+node_modules/
+saves/
+save/
+logs/
+cache/
+# END DazedTL Len project work
+
+# BEGIN DazedTL Len patch files
+# The English translation ships as BepInEx files; every game file stays untouched and untracked.
+/*
+!/.gitattributes
+!/.gitignore
+!/README.md
+!/winhttp.dll
+!/doorstop_config.ini
+!/.doorstop_version
+!/changelog.txt
+!/BepInEx/
+/BepInEx/*
+!/BepInEx/core/
+!/BepInEx/config/
+/BepInEx/config/*
+!/BepInEx/config/BepInEx.cfg
+!/BepInEx/plugins/
+/BepInEx/plugins/*
+!/BepInEx/plugins/AmanaAliveEnglish/
+/BepInEx/plugins/AmanaAliveEnglish/untranslated.txt
+# END DazedTL Len patch files

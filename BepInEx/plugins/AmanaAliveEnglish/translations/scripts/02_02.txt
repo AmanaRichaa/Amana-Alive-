@@ -1,0 +1,61 @@
+@BGM:Stop
+@BGM:004
+@Back:2
+@Img:Character_1:Delete
+@Img:Character_2:Delete
+@Img:Character_3:Delete
+@Name:Delete
+@Event:OnSpImageOnMesage:Talk_stills_000
+ 
+@Event:BlackOut_Wait
+ 
+@Event:BlackIn_Wait
+@Event:OffSpImageOnMesage
+@Img:Character_1:Delete
+@Img:Character_2:Talk_Amana_out_001
+@Img:Character_3:Delete
+@Name:Amana
+Oh, hello? Rami-chan?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Yep?
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_007
+I passed this shop on my way here with the most amazing cream puffs!
+I thought I'd pick some up for you after the stream.<>Can I swing by?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_002
+Really? Thanks! I'll be here!<>Score! I love cream puffs.
+@Name:Amana
+I knew it! I thought I remembered you saying that.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Did I? Maybe I did.<>You've got a good memory, Amana.
+@Name:Amana
+Oh, and you said you liked eclairs too!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Ah... I do.<>Yeah, I think I did say that.
+@Name:Amana
+And vanilla ice cream with honey and whipped cream on top!
+@Name:Rami
+...Did I say that? Would I? I mean, I do like it.<>You really do remember everything.
+@Name:Amana
+And tipping all the sugar from the bottom of the bag into your mouth after a churro at the amusement park!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_005
+Did I seriously tell you that?!<>I mean, I love doing that, but still!
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_001
+Huh? Did I get something wrong?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+No, it's just... Is your memory that good,<>or can I just not trust my own anymore?
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_006
+Anyway, I'll bring you cream puffs!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Okaaay.
+@Event:NextScene
+ 

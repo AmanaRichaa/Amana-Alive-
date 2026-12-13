@@ -1,0 +1,9 @@
+@BGM:Stop
+@BGM:001
+@Img:Character_1:Delete
+@Img:Character_2:Delete
+@Img:Character_3:Delete
+@Name:Delete
+Stage 4 Short - Chat
+@Event:NextScene
+ 

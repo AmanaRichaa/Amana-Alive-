@@ -1,0 +1,138 @@
+@BGM:Stop
+@BGM:004
+@Img:Character_1:Delete
+@Img:Character_2:Talk_Amana_in_012
+@Img:Character_3:Talk_Rami_in_001
+@Name:Amana
+I'm baaack!<>Did you witness the great Amana in all her glory?!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Yeah, I saw. I saw.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+...So, when you hit those spikes and your clothes go flying, is that on purpose?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_001
+Huh? What do you mean?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+...Never mind, then.<>(Is it a succubus thing...?)
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_002
+Anyway! About where I'm going for my next stream...
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Whoa, slow down.<>You went a long way today. Don't you want a break?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_014
+Nope! There are so many hidden wonders out there just waiting for me!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+You just wanna run.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Hang on, though.<>Amana, you haven't forgotten our deal, have you?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_005
+Deeeal?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+Knew it. I help you with your streams,<>you help me with my channel. Remember?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_006
+Oh... yeah... that...<>I mean, it's not like I forgot...
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+What's with that tone?<>You're doing those paid streams on my channel, young lady.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_007
+That's fine, but...<>Rami-chan, the stuff you do on your adult channel...
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_005
+Like that last video. What was it called again?
+@Event:OnImage:Talk_stills_001
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_002
+"A Full Day of Bareback Sex in the Stable! Gallons of Horse Cum at Both Ends"
+@Event:OffImage
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_007
+That! Is that how hardcore you have to go to make it in that business...?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Huh? No?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_008
+What?! Then why do it?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+It's my kink.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_006
+Oh... Huh.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+What? You're a succubus.<>Surely a horse or two won't scare you off.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_007
+Well, even I have foods I don't like...
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+...That's how you see it, huh?<>Anyway, you pick the content. Just stick to the schedule.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_005
+Aye aye, got it!<>I've been craving some life force anyway, so why not?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+So where are you headed next?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_002
+Right! About that...
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_010
+Someone left a comment on my stream<>recommending a place. Thought I'd check it out!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_005
+...Excuse me? Hold on.<>You're taking some viewer's word for it and just going there?!
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_009
+Yep.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_006
+What, is that bad?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+Bad... Well, we won't know till you go,<>but most people would ignore it. Sounds shady.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_008
+I can't just ignore them!<>They went to the trouble of leaving me a comment.
+@Name:Rami
+...You really are...<>Actually, that's so like you.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Oh, fine.<>Send it over. I'll see what I can find out about the place.
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_002
+Okaaay, will do!
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_002
+...
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_001
+...Hey, Rami-chan?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Hm?
+@Name:Amana
+@Img:Character_2:Talk_Amana_in_014
+You're a real sweetheart, you know that?
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+Well, I am an angel.
+@Event:OnSpImageOnMesage:Talk_stills_002
+@BGM:Stop
+@SE:Yokokudon
+@Event:Wait_1s
+ 
+@Event:NextScene
+ 

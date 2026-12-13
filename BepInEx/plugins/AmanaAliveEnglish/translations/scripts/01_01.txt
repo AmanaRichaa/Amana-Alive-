@@ -1,0 +1,57 @@
+@BGM:Stop
+@BGM:004
+@Back:1
+@Img:Character_1:Delete
+@Img:Character_2:Delete
+@Img:Character_3:Delete
+@Name:Delete
+@Event:OnSpImageOnMesage:Talk_stills_000
+ 
+@Event:BlackOut_Wait
+ 
+@Event:BlackIn_Wait
+@Event:OffSpImageOnMesage
+@Img:Character_3:Talk_Rami_in_001
+@Name:Rami
+Uh, hello? Amana?<>Can you hear me?
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_001
+Oh, Rami-chan?<>I'm live right now.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+I know, I know.<>I'm watching you from here.
+It's your first stream. Just checking everything's working.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_007
+Ooh, that's my Rami-senpai!<>Thanks to you, all the gear's working like a charm!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_004
+Good. Glad to hear it.
+@Img:Character_3:Talk_Rami_in_001
+Though what really worries me is you getting banned.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_003
+Banned? Meeee?<>No, no, no. I'll be fine.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_008
+Just because I'm a succubus<>doesn't mean I'm gonna strip on stream!
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_007
+My clothes might snag on a spike,<>but it's not like that'll show anything!<>This isn't some manga or anime.
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+...Well, be careful. Oh, and...<>...that... don't for...
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_012
+Huh? Hellooo?<>You're breaking up!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_001
+Must be where you are. Signal keeps cutting out.<>Anyway, we'll talk when you get home after the stream.
+@Name:Amana
+@Img:Character_2:Talk_Amana_out_004
+Okay, see you later!
+@Name:Rami
+@Img:Character_3:Talk_Rami_in_003
+Yeah, later.
+@Event:NextScene
+ 

@@ -1,0 +1,325 @@
+@Event:BlackBack
+@SE:Stop
+@BGM:Stop
+@BGM:01
+@Name:Delete
+A man and a woman stand in a dim room.
+One is a succubus.<>Amana Amanai, a succubus who makes her living streaming.
+The other is a middle-aged man in a suit, oddly overdressed for this hot, stuffy room.<>His mustache gives him a gentlemanly air.
+@Name:Amana
+"Okay! Let's start today's stream! We've got a guest today, sooo...<>Would you introduce yourself?"
+@Name:Delete
+At Amana's prompting, the man nods and speaks.
+@Name:Onda
+"Thank you for having me. My name is Onda. I am a practicing hypnotist."
+@Name:Delete
+With a peculiar cadence, strange yet somehow captivating,
+the man introduces himself as a hypnotist.
+@Name:Amana
+"Today's special! Can you hypnotize a succubus?<>I'm gonna put that question to the test myself!"
+@Name:Onda
+"Amana-san, what comes to mind when you think of hypnosis?"
+@Name:Delete
+Onda puts the question to Amana.
+@Name:Amana
+"Um, like, obeying every order, or having your whole idea of what's normal rewritten...?"
+"And of course swinging a coin on a string and going, 'You're getting sleeeepy'!"
+@Name:Delete
+Amana answers innocently.
+@Name:Onda
+"Ha ha, I see, I see. Yes, a great many people have that impression."
+@Name:Delete
+Onda smiles, toying with his mustache.
+@Name:Onda
+"I hate to disappoint you so soon, but hypnosis has its limits.<>One cannot issue extreme commands, such as forcing someone to take their own life."
+@Name:Amana
+"Huh? That doesn't sound all that impressive."
+@Name:Onda
+"Hypnosis is the art of speaking to the subconscious.<>No matter the subject, one cannot compel them to do what they subconsciously reject."
+"I imagine that holds true for humans and succubi alike.<>In any case, making anyone do something against their wishes goes against my principles."
+@Name:Amana
+"Then what can you make someone do?"
+@Name:Onda
+"Anything they subconsciously desire.<>...Ah, Amana-san, come to think of it, isn't it rather hot in here?"
+@Name:Amana
+"Huh...? Oh, yeah, I guess it is..."
+@Name:Onda
+"Isn't it? Why don't you take off your clothes, then?"
+@Name:Amana
+"Yeah, let's do that!"
+@Name:Onda
+"Ah, since we're on camera,<>how about giving our viewers a treat? Leave them halfway off and keep your arms up."
+@Name:Amana
+"Ohhh, good idea...<sprite=1>"
+@Name:Delete
+@Event:BlackIn
+@Img:H_scene15_001
+Amana poses for the camera exactly as instructed, half undressed.
+Hot steam wafts<sprite=1> from her sweaty armpits and cleavage.
+@Name:Onda
+"How's that, Amana-san? Nice and cool now, isn't it?"
+@Name:Amana
+@Img:H_scene15_002
+"Yeah, feels goood.<sprite=1><sprite=1>"
+@Name:Delete
+@Img:H_scene15_007
+Our astute viewers will have noticed that Amana is already under his spell!
+When, then, did Onda hypnotize Amana?<>...It began the moment he introduced himself!
+Onda's peculiar cadence draws his subject into a state of profound relaxation,<>until listening to his voice and following his instructions feels perfectly natural.
+All that remains is to guide the subject along.<>"It's what everyone wants." "This will feel good."
+For Amana, ever eager to please her viewers and always true to her appetites, those words work wonders!
+@Name:Amana
+@Img:H_scene15_008
+"Ummm, what do we do now?"
+@Name:Delete
+Even under hypnosis, Amana can converse of her own free will.<>Controlling a subject without their realizing they're under is Onda's specialty.
+@Name:Onda
+"Our theme was 'Can you hypnotize a succubus?' Correct?<>Then how about this?"
+"You're a succubus, Amana-san. You must be a veteran of all things sexual.<>Surely an amateur's touch couldn't excite you, let alone bring you to climax?"
+@Name:Amana
+@Img:H_scene15_007
+"Yeah, I'm a succubus, after all.<sprite=1> Nothing to worry about!<sprite=1><sprite=1>"
+@Name:Delete
+Amana answers airily.<>Her condition is obvious to any observer. She herself has no idea.
+@Name:Onda
+"Splendid! I'm going to touch your breasts now.<>Please try to resist any pleasure you may feel."
+@Name:Amana
+"Sure thing!<sprite=1>"
+@Name:Onda
+"And I'll give you a suggestion. Let's see...<>From now on your breasts are weak, helpless things. The slightest touch gives you immense pleasure."
+"If hypnosis has no effect, you should be able to resist. What do you say?"
+@Name:Amana
+@Img:H_scene15_008
+"Okaaay!<sprite=1><sprite=1>"
+@Name:Onda
+"To make things clear for our viewers, if you do feel anything,<>please let us know loud and clear. Understood?"
+@Name:Amana
+"Got iiit!<sprite=1>"
+@Img:H_scene15_012
+"All right, everyone!<sprite=1><sprite=1> I'm gonna show you hypnosis doesn't work on a succubus!<sprite=1><>Cheer me on!<sprite=1><sprite=1>"
+@Name:Onda
+"If you'll excuse me."
+@Name:Delete
+Pinch<sprite=1>
+@Name:Amana
+@Img:H_scene15_006
+"Hwoh?!<sprite=1><sprite=1><sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Onda lightly touches Amana's nipple with a fingertip.<>Her whole body leaps into the air!
+@Name:Amana
+@Img:H_scene15_009
+"Hhhkyuuu...<sprite=1><sprite=1> O-okay, I held out!<sprite=1><sprite=1>"
+@Name:Delete
+@Img:H_scene15_011
+Amana exhales, trembling all over.
+@Name:Onda
+"Oh, splendid! I have my work cut out for me.<>But surely this feels good?"
+@Name:Delete
+His fingertips roll her nipple!
+@Name:Amana
+@Img:H_scene15_005
+"Hyi?!<sprite=1><sprite=1><sprite=1> Ha, hah!<sprite=1> Ohhh...<sprite=1> S-still doing fine, I think!<sprite=1>"
+@Name:Onda
+"I see. Just what I'd expect of a succubus.<>Let's try a little harder."
+@Name:Delete
+Rub rub rub rub rub<sprite=1><sprite=1><sprite=1><sprite=1><sprite=1>
+@Name:Amana
+@Img:H_scene15_006
+"Ahhyu?!<sprite=1><sprite=1><sprite=1> Aah<sprite=1> Wait a sec!<sprite=1><sprite=1> Ohhh!<sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+@Img:H_scene15_005
+Spit drips from the corner of Amana's mouth. Her face is scarlet!
+@Name:Onda
+"Oh dear, Amana-san, are you perhaps enjoying...?"
+@Name:Amana
+@Img:H_scene15_010
+"I'm not!<sprite=1><sprite=1> Ohhh!<sprite=1> No rubbing!<sprite=1><sprite=1> Can't feel a thing!<sprite=1><sprite=1>"
+@Name:Delete
+@Img:H_scene15_009
+Amana's body jerks with each movement of his fingers.<>Moans spill out despite her best efforts!
+@Name:Onda
+"Hmm, a formidable opponent. Let's increase the stimulation.<>I expect this will feel even better. Are you ready?"
+@Name:Amana
+@Img:H_scene15_012
+"Hah<sprite=1> Hah<sprite=1> I'm fiiine!<sprite=1> Leave it to me!<sprite=1>"
+@Name:Delete
+Onda flicks Amana's nipple!
+@Name:Amana
+@Img:H_scene15_006
+"Nnnohhh!<sprite=1><sprite=1><sprite=1><sprite=1><sprite=1><sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Amana arches back!
+@Name:Onda
+"Oh? Didn't you feel that one?"
+@Name:Amana
+@Img:H_scene15_010
+"Ohh<sprite=1><sprite=1> Didn't feel...<sprite=1> Naaah<sprite=1> I felt...<sprite=1><sprite=1> Ohhh!<sprite=1><sprite=1><sprite=1><>I'm talking!<sprite=1><sprite=1><sprite=1> Don't flick...<sprite=1><sprite=1> Hgyu!<sprite=1><sprite=1> Shtop!<sprite=1><sprite=1><sprite=1>"
+@Name:Onda
+"I see. You feel nothing. Let's carry on, then."
+@Name:Delete
+@Img:H_scene15_005
+Flick<sprite=1> Flick<sprite=1> Flick<sprite=1> Flick<sprite=1>
+With every rhythmic flick of her nipple, Amana jumps in time!
+@Name:Amana
+@Img:H_scene15_006
+"Whoa<sprite=1> Ohh<sprite=1><sprite=1> Nghhhh<sprite=1><sprite=1><sprite=1><sprite=1> Feels so...<sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+As he toys with Amana's nipple,<>Onda can feel his technique working to great effect.
+At the same time, something feels faintly off.<>Could a suggestion really take hold this deeply?
+A nagging fear grips him. The subject he should have in the palm of his hand<>feels somehow beyond his reach.
+@Name:Amana
+@Img:H_scene15_005
+"Hah<sprite=1><sprite=1><sprite=1> Hah<sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Teeth gritted, Amana seems to be fighting the pleasure for all she's worth.
+@Name:Onda
+"Well? Still convinced the suggestion hasn't taken hold?"
+@Name:Amana
+@Img:H_scene15_009
+"I-it hasn't...<sprite=1><sprite=1><sprite=1>"
+@Name:Onda
+"Very well. Time for the finishing touch."
+@Img:H_scene15_005
+"I'm going to touch your breasts and give the command 'Come.'<>If the suggestion hasn't taken hold, you won't be able to climax."
+@Name:Delete
+Onda speaks in that distinctive cadence.
+@Name:Onda
+"However, should you climax, the suggestion will take hold more deeply still,<>to the very core of your being. Understood?"
+@Name:Amana
+@Img:H_scene15_009
+"Y-yes...<sprite=1><sprite=1> I'll be fine...<sprite=1><sprite=1>"
+@Name:Delete
+Her body tells a different story. She thrusts out her chest expectantly,<>trembling all over.
+@Name:Onda
+"Now, Amana-san. Come."
+@Name:Delete
+@Img:H_scene15_017
+Squeeeeeeze<sprite=1><sprite=1><sprite=1><sprite=1>
+Both stiff nipples are pinched hard at once!
+@Name:Amana
+@Img:H_scene15_018
+"Ohhhhh?!<sprite=1><sprite=1> I'm comiiiing!<sprite=1><sprite=1> Coming!<sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+The instant he gives the command, Amana arches violently back in a tremendous climax!
+Pinch<sprite=1> Pinch<sprite=1> Pinch<sprite=1> Pinch<sprite=1> Pinch<sprite=1>
+@Name:Amana
+"Hoh<sprite=1> Ohhh<sprite=1> Ah, coming, coming, coming!<sprite=1><sprite=1><sprite=1> Coming from my nipples!<sprite=1> Whoaaah, comiiiing!<sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Arms still raised in that undignified pose, Amana comes again and again<>in time with each pinch of her nipples!
+Certain of victory, Onda lets go of her nipples.
+@Img:H_scene15_005
+@Name:Onda
+"Fufu, what did you think, viewers? That is the power of hypnosis."
+@Name:Delete
+Amana pants, hah<sprite=1> hah<sprite=1> her shoulders heaving as she basks in the afterglow.
+@Name:Onda
+"Amana-san, I trust you now have a better understanding of hypnosis?"
+@Name:Amana
+@Img:H_scene15_008
+"Y-yes...<sprite=1> It felt... really good...<sprite=1><sprite=1> I want it to feel even better...<sprite=1>"
+@Name:Onda
+"My, my, how unbecoming. What a naughty succubus."
+@Name:Amana
+@Img:H_scene15_010
+"Hgyu!<sprite=1><sprite=1><sprite=1> I'm comiiiing!<sprite=1><sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Amana climaxes without so much as a touch to her nipples!!
+@Name:Onda
+@Img:H_scene15_005
+"...?"
+@Name:Delete
+Onda tilts his head.<>His suggestion was for her to climax when ordered to come.
+Why, then, did she climax just now?
+@Name:Onda
+"...Amana-san."
+@Name:Amana
+@Img:H_scene15_008
+"Y-yesh?"
+@Name:Onda
+"Come."
+@Name:Amana
+@Img:H_scene15_006
+"Hnnngh<sprite=1><sprite=1><sprite=1><sprite=1> Ohh, I'm coming!<sprite=1><sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Amana shudders violently and climaxes again!!
+@Img:H_scene15_005
+Onda folds his arms and ponders.
+@Name:Onda
+"Amana-san, we can't have you overcome with pleasure at every turn."
+@Name:Amana
+@Img:H_scene15_009
+"Aaaah<sprite=1><sprite=1> I'm shorryyy!<sprite=1><sprite=1> Coming, coming, coming!<sprite=1><sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Amana climaxes!
+@Name:Onda
+"...I know a restaurant with a lovely view. Would you care to come along afterward?"
+@Name:Amana
+@Img:H_scene15_006
+"Ahhh, coming!<sprite=1><sprite=1><sprite=1> I'd love to, ohhh, coming!<sprite=1><sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Amana climaxes!
+@Img:H_scene15_005
+@Name:Onda
+"It's in Tameike-Sanno. Come by train."
+@Name:Amana
+@Img:H_scene15_006
+"...Ohh?<sprite=1> Yep, I'm coming!<sprite=1><sprite=1> Comiiiing!<sprite=1><sprite=1><sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Amana climaxes!
+@Img:H_scene15_005
+Fear begins to stir in Onda's heart.<>Clearly something beyond his original suggestion is happening to Amana.
+A response to every occurrence of the sound "come," even buried in another word...<>He's never seen anything like it.
+Are succubi particularly susceptible to suggestion? Or is Amana simply too eager for pleasure?
+Either way, his professional ethics tell him he must go no further.
+@Name:Onda
+"Amana-san, I shall now count down from ten and clap my hands.<>You will wake up, and the suggestion will fade away entirely."
+@Name:Amana
+@Img:H_scene15_008
+"Hah<sprite=1> Hah<sprite=1> U-understood!<sprite=1>"
+@Name:Onda
+"Ten... nine... eight... The fog in your head clears, leaving you refreshed."
+@Name:Amana
+@Img:H_scene15_007
+"Haaah...<sprite=1> Haaah...<sprite=1>"
+@Name:Delete
+Amana's ragged breathing slowly settles.
+@Name:Onda
+"Seven... six... five... Keep breathing just like that. Your heavy limbs gradually become..."
+@Name:Amana
+@Img:H_scene15_010
+"Aaaaah!<sprite=1><sprite=1><sprite=1> Nooo, coming!<sprite=1><sprite=1> Hnnngh<sprite=1><sprite=1><sprite=1><sprite=1>"
+@Name:Delete
+Amana climaxes!
+@Img:H_scene15_005
+@Name:Onda
+"?! ...Ah, my apologies. Let's try that again.<>I'll dispense with the extra words this time."
+"Ten... nine... eight... seven... six... five... four... three... two... one... zero!"
+@Name:Delete
+Clap!
+@Img:H_scene15_004
+Onda claps his hands.<>Light returns to Amana's vacant eyes!
+@Name:Amana
+@Img:H_scene15_004
+"H-huh? What was I...?"
+@Name:Onda
+"Amana-san."
+@Name:Amana
+@Img:H_scene15_001
+"Yes?"
+@Name:Onda
+"Ikejiri-Ohashi. Come by train."
+@Name:Amana
+@Img:H_scene15_002
+"?"
+@Name:Onda
+"It appears the suggestion has worn off entirely."
+@Name:Amana
+@Img:H_scene15_001
+"Whaaat?! You hypnotized me?! No way!"
+@Name:Delete
+Amana seems genuinely astonished. She remembers nothing.
+Thus ended the day's stream.<>The archive became a prized record of a Mare's responses under hypnosis.
+Onda, however, never hypnotized another Mare.<>He'd realized how little we know of their minds, even compared to our own.
+Oblivious to all this, Amana simply enjoyed a delicious dinner<>at a restaurant with a lovely view.
+@Event:NextScene
+ 
